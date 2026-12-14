@@ -28,13 +28,13 @@ button{font:inherit;color:inherit}
 .lb.bd span{white-space:normal;width:max-content;max-width:250px;text-align:center;background:var(--pn);border:1px solid var(--ln);border-radius:6px;padding:3px 8px;text-shadow:none;font-weight:500;font-size:calc(14px*var(--k))}
 .hc .lb{font-weight:700}
 #hd{position:fixed;left:18px;top:12px;right:220px;pointer-events:none}
-#hd small{display:block;color:var(--r);font-weight:500;font-size:calc(15px*var(--k));white-space:pre}
-#hd h1{font-family:"Inter",sans-serif;font-weight:600;letter-spacing:-.01em;margin:6px 0 0;font-size:calc(clamp(20px,2.1vw,28px)*var(--k));line-height:1.15}
-#hd h2{font-family:"Inter",sans-serif;margin:6px 0 0;font-size:calc(clamp(17px,1.6vw,22px)*var(--k));line-height:1.2;font-weight:600;display:flex;gap:10px;align-items:baseline}
+#hd small{display:block;color:var(--r);font-weight:500;font-size:calc(17px*var(--k));white-space:pre}
+#hd h1{font-family:"Inter",sans-serif;font-weight:600;letter-spacing:-.01em;margin:6px 0 0;font-size:calc(clamp(24px,2.5vw,36px)*var(--k));line-height:1.15}
+#hd h2{font-family:"Inter",sans-serif;margin:6px 0 0;font-size:calc(clamp(20px,1.9vw,27px)*var(--k));line-height:1.2;font-weight:600;display:flex;gap:10px;align-items:baseline}
 #hd h2 b{color:var(--r)}
 #tx{display:none;margin:6px 0 0;max-width:60ch;font-size:calc(15px*var(--k));background:var(--pn);padding:8px 12px;border-radius:8px;border:1px solid var(--ln)}
 .txt #tx{display:block}
-#fx{position:fixed;left:18px;top:128px;max-width:min(430px,42vw);background:var(--pn);border:1px solid var(--ln);border-radius:10px;padding:10px 14px;font-size:calc(16px*var(--k));display:grid;gap:5px;max-height:calc(100vh - 250px);overflow:auto}
+#fx{position:fixed;left:18px;top:150px;max-width:min(680px,44vw);background:var(--pn);border:1px solid var(--ln);border-radius:10px;padding:10px 14px;font-size:calc(25px*var(--k));display:grid;gap:8px;max-height:calc(100vh - 230px);overflow:auto}
 #fx:empty{display:none}#fx div{line-height:1.35}
 .novb #fx{display:none!important}
 .fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;font-size:.92em;margin:0 3px}.fr>span:first-child{border-bottom:1.5px solid currentColor;padding:0 3px}
@@ -64,6 +64,8 @@ body.slide #c3,body.slide #lbl,body.slide #hd,body.slide #fx,body.slide #ft,body
 .stg .ft{font:500 1.51cqw/1.21 "DM Sans",sans-serif;color:#005492;white-space:pre}
 .stg .k{font:600 2.5cqw/1.21 "Inter",sans-serif;color:#005492}
 .stg .pr{font:600 2cqw/1.25 "Inter",sans-serif}
+.stg .fm{font:600 3cqw/1.2 "Inter",sans-serif;color:#101820;white-space:nowrap}.stg .fm b{color:#005492;font-weight:600}
+.stg .tag{font:600 2.2cqw/1.2 "Inter",sans-serif;color:#fff;background:#005492;border-radius:.5cqw;padding:.2cqw .6cqw}
 .stg svg{overflow:visible}
 .stg svg text{font-family:"Inter",sans-serif}
 [data-s],[data-h]{transition:opacity .5s ease}
@@ -71,6 +73,7 @@ body.slide #c3,body.slide #lbl,body.slide #hd,body.slide #fx,body.slide #ft,body
 @media (prefers-reduced-motion:reduce){[data-s],[data-h]{transition:none}}
 </style>
 <div id="sl" aria-live="polite"></div>
+<style>body.blk::after{content:"";position:fixed;inset:0;background:#000;z-index:99}</style>
 
 
 <style>
@@ -118,12 +121,12 @@ details{margin-bottom:10px}summary{cursor:pointer;font-weight:600;min-height:32p
   <p style="margin:0;color:var(--mu)">Teclado: ← → passos · espaço toca/pausa · PageUp/PageDown cenas · F tela cheia · T vista de cima · V vista 3D. O endereço com #nome abre direto uma cena (por exemplo #p32).</p>
 </div>
 <div id="bar" role="group" aria-label="Controles">
-  <button id="ps" aria-label="Cena anterior" title="Cena anterior (PageUp)">⏮</button>
+  <button id="ps" aria-label="Cena anterior" title="Cena anterior (P)">⏮</button>
   <div id="steps"></div><span class="sep"></span>
-  <button id="prev" aria-label="Passo anterior" title="Passo anterior (←)">◀</button>
+  <button id="prev" aria-label="Passo anterior" title="Passo anterior (← ou PageUp do passador)">◀</button>
   <button id="play" aria-label="Tocar ou pausar" title="Tocar o próximo passo / pausar (espaço)">▶</button>
-  <button id="next" aria-label="Próximo passo" title="Próximo passo / pular (→)">▶|</button>
-  <button id="ns" aria-label="Próxima cena" title="Próxima cena (PageDown)">⏭</button>
+  <button id="next" aria-label="Próximo passo" title="Próximo passo (→ ou PageDown do passador)">▶|</button>
+  <button id="ns" aria-label="Próxima cena" title="Próxima cena (N)">⏭</button>
   <span class="sep"></span>
   <button id="sp" title="Velocidade">1×</button>
   <button id="v3" title="Vista 3D (V)">3D</button><button id="vt" title="Vista de cima (T)">Topo</button>
@@ -1886,10 +1889,79 @@ const fly=to=>{flyT={p0:cam.position.clone(),t0:ctl.target.clone(),to:to(),k:0}}
 $('v3').onclick=()=>fly(poseHome);$('vt').onclick=()=>fly(poseTop);
 const fsz=()=>{try{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{})}catch(_){}};$('fs').onclick=fsz;
 addEventListener('keydown',ev=>{const k=ev.key;if(k===' '){ev.preventDefault();toggle()}else if(k==='ArrowRight'){ev.preventDefault();next()}else if(k==='ArrowLeft'){ev.preventDefault();prev()}
- else if(k==='PageDown'){ev.preventDefault();CI<SC.length-1&&load(CI+1)}else if(k==='PageUp'){ev.preventDefault();CI>0&&load(CI-1)}
+ else if(k==='PageDown'||k==='ArrowDown'||k==='Enter'){ev.preventDefault();next()}else if(k==='PageUp'||k==='ArrowUp'||k==='Backspace'){ev.preventDefault();prev()}
+ else if(/^[nN]$/.test(k)){CI<SC.length-1&&load(CI+1)}else if(/^[pP]$/.test(k)){CI>0&&load(CI-1)}
+ else if(k==='.'||/^[bB]$/.test(k)){ev.preventDefault();document.body.classList.toggle('blk')}
  else if(/^[fF]$/.test(k))fsz();else if(/^[tT]$/.test(k))fly(poseTop);else if(/^[vV]$/.test(k))fly(poseHome)});
 /* menu de cenas */
-{const ord=['objetivos','dist','escada','p29q','p29h','p29v','p30','p31','soh','rho','p32','p33','p33x','p34','p34a','escadaR','fim'],est=['escada3d','beta','p27a','p27b','p27c','p27d','p34b','p35a','p35b','p36a','p36b'];
+
+{const TRI=(o={})=>{const ang=o.ang?`<path d="M190 480 A110 110 0 0 0 168 414" fill="none" stroke="#D4537E" stroke-width="5"/><path d="M80 480 L190 480 A110 110 0 0 0 168 414 Z" fill="#D4537E" opacity=".18"/>`:'<path d="M180 480 A100 100 0 0 0 160 420" fill="none" stroke="#D4537E" stroke-width="4"/>';
+ return `<svg viewBox="0 0 760 600" style="width:100%;height:auto" role="img" aria-label="Triângulo da escada: anda 4 m, sobe 3 m, mede 5 m">
+ <path d="M640 480 h-34 v-34 h34" fill="none" stroke="#101820" stroke-width="2"/>
+ <line x1="80" y1="480" x2="640" y2="480" stroke="#5E5E5E" stroke-width="8" stroke-linecap="round"/>
+ <line x1="640" y1="480" x2="640" y2="60" stroke="#D85A30" stroke-width="8" stroke-linecap="round"/>
+ <line x1="80" y1="480" x2="640" y2="60" stroke="#1D9E75" stroke-width="10" stroke-linecap="round"/>${ang}
+ <text x="${o.ang?215:200}" y="450" font-size="40" font-weight="600" fill="#D4537E">θ</text>
+ <text x="360" y="535" font-size="32" font-weight="600" fill="#5E5E5E" text-anchor="middle">dH = 4 m</text><text x="360" y="575" font-size="26" fill="#5E5E5E" text-anchor="middle">adjacente</text>
+ <text x="660" y="260" font-size="32" font-weight="600" fill="#D85A30">dV = 3 m</text><text x="660" y="298" font-size="26" fill="#D85A30">oposto</text>
+ <text x="300" y="200" font-size="32" font-weight="600" fill="#1D9E75" text-anchor="middle">d = 5 m</text><text x="300" y="238" font-size="26" fill="#1D9E75" text-anchor="middle">hipotenusa (VG)</text></svg>`};
+const RIGHT=(svg,y=250)=>`<div style="left:${PX(1060)};top:${PX(y)};width:${PX(760)}">${svg}</div>`;
+SC.push({id:'trig',g:G3,t:'SOH CAH TOA no triângulo da escada',pg:'lembrete do ensino médio',steps:[
+ st('O triângulo da escada',4,[],'A longarina anda 4 m, sobe 3 m e mede 5 m.'),
+ st('SOH: seno',4,[],'Seno = oposto ÷ hipotenusa.'),
+ st('CAH: cosseno',4,[],'Cosseno = adjacente ÷ hipotenusa.'),
+ st('TOA: tangente',4,[],'Tangente = oposto ÷ adjacente.'),
+ st('Na projeção cotada',4,[],'Oposto = dV, adjacente = dH, hipotenusa = d.')],
+ sl:`<div class="stg">${HEAD('Elementos da reta    /    Lembrete','Apostila   /   p. 31','SOH CAH TOA na escada')}
+ ${E('bd',136,300,'A longarina forma um triângulo retângulo: anda 4 m, sobe 3 m e mede 5 m.',{w:860,s:1})}
+ ${[['SOH','sen θ = <b>3/5</b> = 0,6','seno = oposto ÷ hipotenusa'],['CAH','cos θ = <b>4/5</b> = 0,8','cosseno = adjacente ÷ hipotenusa'],['TOA','tg θ = <b>3/4</b> = 0,75','tangente = oposto ÷ adjacente']].map(([k,f,x],n)=>E('tag',136,470+n*165,k,{s:n+2})+E('fm',320,462+n*165,f,{s:n+2})+E('sm',320,532+n*165,x,{w:700,s:n+2})).join('')}
+ ${E('pr',136,950,'Na projeção cotada: oposto = dV, adjacente = dH, hipotenusa = d (a VG).',{w:1650,s:5})}
+ ${RIGHT(TRI(),230)}</div>`});
+SC.push({id:'incl',g:G3,t:'Inclinação θ',pg:'p. 31',steps:[
+ st('O que é a inclinação',4,[],'O menor ângulo que a reta forma com π′.'),
+ st('Fórmula: tangente',4,[],'tg θ = dV ÷ dH.'),
+ st('Ângulo: arco tangente',4,[],'θ = arctg (dV ÷ dH).'),
+ st('Na escada',5,[],'θ = arctg (3/4) ≈ 36,87°.')],
+ sl:`<div class="stg lb2">${HEAD('Elementos da reta    /    1','Apostila   /   p. 31','Inclinação θ')}
+ ${E('bd',136,300,'A inclinação é o menor ângulo θ que a reta forma com o plano de projeção π′.',{w:860,s:1})}
+ ${E('fm',136,480,'tg θ = <b>dV / dH</b>',{s:2})}${E('sm',136,555,'oposto ÷ adjacente (o TOA)',{w:860,s:2})}
+ ${E('fm',136,650,'θ = arctg (dV / dH)',{s:3})}
+ ${E('bq',136,800,'Na escada: θ = arctg (3/4) ≈ 36,87°',{w:880,s:4})}${E('sm',136,870,'No desenho, θ aparece em verdadeira grandeza depois do rebatimento e pode ser medido com transferidor.',{w:880,s:4.3})}
+ ${RIGHT(TRI({ang:1}),230)}</div>`});
+SC.push({id:'rhoS',g:G3,t:'Coeficiente de redução ρ (rô)',pg:'p. 31',steps:[
+ st('O que é',4,[],'Quanto a reta encolhe na projeção.'),
+ st('Fórmula',4,[],'ρ = cos θ = dH ÷ d.'),
+ st('Na escada',4,[],'ρ = 4/5 = 0,80.'),
+ st('Casos extremos',4,[],'Horizontal: ρ = 1. Vertical: ρ = 0.')],
+ sl:`<div class="stg">${HEAD('Elementos da reta    /    2','Apostila   /   p. 31','Coeficiente de redução ρ (rô)')}
+ ${E('bd',136,300,'Diz quanto a reta encolhe quando é projetada na planta.',{w:860,s:1})}
+ ${E('fm',136,450,'ρ = cos θ = <b>dH / d</b>',{s:2})}${E('sm',136,525,'adjacente ÷ hipotenusa (o CAH)',{w:860,s:2})}
+ ${E('bq',136,640,'Na escada: ρ = 4/5 = 0,80',{w:880,s:3})}${E('sm',136,710,'A planta mostra 80% do comprimento real: 4 m de 5 m.',{w:880,s:3.3})}
+ ${E('sm',136,830,'Reta horizontal: ρ = 1, não encolhe.<br>Reta vertical: ρ = 0, vira um ponto.',{w:880,s:4})}
+ ${RIGHT(`<svg viewBox="0 0 760 420" style="width:100%;height:auto" role="img" aria-label="Comprimento real de 5 m comparado com a planta de 4 m">
+ <g data-s="1"><text x="0" y="60" font-size="32" font-weight="600" fill="#1D9E75">real (VG): 5 m</text><rect x="0" y="80" width="700" height="56" rx="8" fill="#1D9E75"/></g>
+ <g data-s="1.4"><text x="0" y="230" font-size="32" font-weight="600" fill="#5E5E5E">na planta (dH): 4 m</text><rect x="0" y="250" width="560" height="56" rx="8" fill="#878787"/></g>
+ <g data-s="3"><line x1="560" y1="230" x2="560" y2="330" stroke="#005492" stroke-width="3" stroke-dasharray="8 6"/><text x="580" y="290" font-size="40" font-weight="600" fill="#005492">80%</text></g></svg>`,300)}</div>`});
+{let mt='';for(let n=0;n<4;n++){const x=60+150*n,y=470-112.5*n;mt+=`<path d="M${x} ${y} H${x+150}" stroke="#878787" stroke-width="4" fill="none"/><path d="M${x+150} ${y} V${y-112.5}" stroke="#D85A30" stroke-width="5" fill="none"/><text x="${x+75}" y="${y+34}" font-size="24" fill="#5E5E5E" text-anchor="middle">1 m</text><text x="${x+160}" y="${y-48}" font-size="24" font-weight="600" fill="#D85A30">0,75 m</text>`}
+SC.push({id:'decl',g:G3,t:'Declive',pg:'p. 31',steps:[
+ st('O que é',4,[],'Quanto a reta sobe a cada 1 m na horizontal.'),
+ st('Fórmula',4,[],'de = tg θ = dV ÷ dH.'),
+ st('Na escada, metro a metro',5,[],'3 ÷ 4 = 0,75 = 75%: sobe 75 cm a cada metro.'),
+ st('Outros exemplos',4,[],'0%, 10%, 75% e 100%.'),
+ st('Inclinação × declive',4,[],'Inclinação é ângulo; declive é razão.')],
+ sl:`<div class="stg lb2">${HEAD('Elementos da reta    /    3','Apostila   /   p. 31','Declive')}
+ ${E('bd',136,300,'Quanto a reta sobe a cada 1 m que ela anda na horizontal.',{w:860,s:1})}
+ ${E('fm',136,440,'de = tg θ = <b>dV / dH</b>',{s:2})}${E('sm',136,515,'subida ÷ caminho na horizontal (o TOA)',{w:860,s:2})}
+ ${E('bq',136,610,'Na escada: 3 ÷ 4 = 0,75 = 75%',{w:880,s:3})}${E('sm',136,680,'Sobe 75 cm a cada 1 m andado.',{w:880,s:3.3})}
+ ${E('sm',136,770,'<b style="color:#005492">0%</b> chão plano &nbsp;·&nbsp; <b style="color:#005492">10%</b> rampa suave<br><b style="color:#005492">75%</b> a nossa escada &nbsp;·&nbsp; <b style="color:#005492">100%</b> 45°',{w:900,s:4})}
+ ${E('pr',136,930,'Inclinação é um ângulo (36,87°). Declive é uma razão (75%).',{w:1650,s:5})}
+ ${RIGHT(`<svg viewBox="0 0 760 560" style="width:100%;height:auto" role="img" aria-label="A longarina anda 4 m e sobe 3 m: a cada 1 m sobe 0,75 m">
+ <line x1="60" y1="470" x2="660" y2="20" stroke="#1D9E75" stroke-width="8" stroke-linecap="round"/>
+ <text x="250" y="250" font-size="30" font-weight="600" fill="#1D9E75" text-anchor="end">longarina</text>
+ <g data-s="3">${mt}</g>
+ <text x="360" y="545" font-size="28" fill="#101820" text-anchor="middle" data-s="3.5">anda 4 m e sobe 3 m</text></svg>`,240)}</div>`})}
+}
+{const ord=['objetivos','dist','escada','p29q','p29h','p29v','p30','trig','incl','p31','rhoS','decl','rho','p32','p33','p33x','p34','p34a','escadaR','fim'],est=['escada3d','soh','beta','p27a','p27b','p27c','p27d','p34b','p35a','p35b','p36a','p36b'];
  const by=id=>SC.find(x=>x.id===id),rest=SC.filter(x=>!ord.includes(x.id)&&!est.includes(x.id));
  const out=[...ord.map(by),...est.map(by),...rest].filter(Boolean);by('escada').g='Pergunta da aula';est.forEach(id=>{const x=by(id);if(x)x.g='Para estudar depois da aula'});SC.length=0;SC.push(...out)}
 {let html='',g0='';SC.forEach((s,i)=>{if(s.g!==g0){html+=`<h4>${s.g}</h4>`;g0=s.g}html+=`<button data-i="${i}">${s.t}<br><small>${s.pg}</small></button>`});$('navl').innerHTML=html;
