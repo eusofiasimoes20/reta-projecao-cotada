@@ -1629,7 +1629,7 @@ SC.push({id:'beta',g:G1,t:'Rebatimento sobre um plano horizontal β',pg:'p. 26',
 /* --- Exercício proposto 1a, p. 27 --- */
 {const A=[5,4],B=[10,8],a=10,b=6,u=nrm(sb(B,A)),n=prp(u),B1=add(B,mul(n,4));const ml=i=>i%2?'':String(i*10);
 SC.push({id:'p27a',g:G1,t:'Ex. 1a: A(50, 40, 100) e B(100, 80, 60)',pg:'p. 27 · u = mm',box:[-.5,12,-2,11.5],cam:'top',steps:[
- st('Dados na épura',6,[Ax(11,11,{lab:ml,t:[0,.2]}),L([5,0],A,{c:GR,w:.012,dash:10,t:[.2,.35]}),L([0,4],A,{c:GR,w:.012,dash:10,t:[.2,.35]}),X(A,'A′(100)',{t:[.35,.5],dx:-62,dy:-6}),
+ st('Dados na épura',6,[Fx('<b>Enunciado da apostila (p. 27):</b> 1. Representar a distância entre os pontos dados. u mm · a) A(50,40,100) e B(100,80,60)',{t:[0,.1],out:1}),Ax(11,11,{lab:ml,t:[0,.2]}),L([5,0],A,{c:GR,w:.012,dash:10,t:[.2,.35]}),L([0,4],A,{c:GR,w:.012,dash:10,t:[.2,.35]}),X(A,'A′(100)',{t:[.35,.5],dx:-62,dy:-6}),
   L([10,0],B,{c:GR,w:.012,dash:12,t:[.5,.65]}),L([0,8],B,{c:GR,w:.012,dash:14,t:[.5,.65]}),X(B,'B′(60)',{t:[.65,.8],dx:10,dy:6}),Fx('A(50, 40, 100) · B(100, 80, 60) · unidade mm (1 cm do desenho = 10 mm)',{t:[0,.2]})]),
  st('dH: a projeção A′B′',5,[L(A,B,{c:BL,w:.035,tool:'ruler',side:1,t:[0,.7]}),Tx(lrp(A,B,.5),'dH',{c:DH,dx:18,dy:8,t:[.6,.8]}),Fx(dHtxt,{t:[.6,.7]}),Fx('dH = √(50² + 40²) ≈ 64,0 mm',{t:[.75,.9]})]),
  st('dV: diferença de cotas',3,[Fx(dVtxt,{t:[0,.3]}),Fx('dV = |60 − 100| = 40 mm',{t:[.4,.7]})]),
@@ -1640,7 +1640,7 @@ SC.push({id:'p27a',g:G1,t:'Ex. 1a: A(50, 40, 100) e B(100, 80, 60)',pg:'p. 27 ·
 /* --- Exercício proposto 1b, p. 27 --- */
 {const C=[4,7],D=[6,3],c=2,d=-3,u=nrm(sb(D,C)),n=prp(u),C1=add(C,mul(n,2)),D1=add(D,mul(n,-3)),dh=len(sb(D,C)),Tp=add(C,mul(u,dh*c/(c-d)));const ml=i=>i%2?'':String(i*10);
 SC.push({id:'p27b',g:G1,t:'Ex. 1b: C(40, 70, 20) e D(60, 30, −30)',pg:'p. 27 · u = mm',box:[-.5,9,-2,9.5],cam:'top',steps:[
- st('Dados na épura',6,[Ax(8,9,{lab:ml,t:[0,.2]}),L([4,0],C,{c:GR,w:.012,dash:12,t:[.2,.35]}),L([0,7],C,{c:GR,w:.012,dash:8,t:[.2,.35]}),X(C,'C′(20)',{t:[.35,.5],dx:-58,dy:-6}),
+ st('Dados na épura',6,[Fx('<b>Enunciado da apostila (p. 27):</b> 1. Representar a distância entre os pontos dados. u mm · b) C(40,70,20) e D(60,30,-30)',{t:[0,.1],out:1}),Ax(8,9,{lab:ml,t:[0,.2]}),L([4,0],C,{c:GR,w:.012,dash:12,t:[.2,.35]}),L([0,7],C,{c:GR,w:.012,dash:8,t:[.2,.35]}),X(C,'C′(20)',{t:[.35,.5],dx:-58,dy:-6}),
   L([6,0],D,{c:GR,w:.012,dash:6,t:[.5,.65]}),L([0,3],D,{c:GR,w:.012,dash:10,t:[.5,.65]}),X(D,'D′(−30)',{t:[.65,.8],dx:10,dy:8}),Fx('C(40, 70, 20) · D(60, 30, −30) · unidade mm',{t:[0,.2]}),Fx('D tem <b>cota negativa</b>: está abaixo de π′',{t:[.7,.85]})]),
  st('r′ e dH',5,[L(add(C,mul(u,-1)),add(D,mul(u,1.2)),{c:BL,w:.035,tool:'ruler',side:-1,t:[0,.7]}),Fx(dHtxt,{t:[.6,.7]}),Fx('dH = √(20² + 40²) ≈ 44,7 mm',{t:[.75,.9]})]),
  st('Perpendiculares a r′ (esquadro)',8,[L(C,add(C,mul(n,2.7)),{c:GR,w:.02,tool:'esq',base:u,t:[0,.48]}),L(D,add(D,mul(n,-3.7)),{c:GR,w:.02,tool:'esq',base:u,t:[.5,1]}),Tx(add(D,mul(n,-3.2)),'cota negativa: lado oposto',{c:'var(--mu)',dx:14,cls:'sm',t:[.85,1]})],
@@ -1652,7 +1652,7 @@ SC.push({id:'p27b',g:G1,t:'Ex. 1b: C(40, 70, 20) e D(60, 30, −30)',pg:'p. 27 �
 /* --- Exercício proposto 1c, p. 27 --- */
 {const E=[3,6];
 SC.push({id:'p27c',g:G1,t:'Ex. 1c: E(30, 60, 100) e F(30, 60, 80)',pg:'p. 28 · u = mm',box:[0,6,3,9,10],cam:'home',steps:[
- st('Mesma projetante',6,[PIq(0,7,3,9,{t:[0,.2]}),Dt([3,6,10],{t:[.15,.3],out:1}),Dt([3,6,8],{t:[.2,.35],out:1}),Tx([3,6,10],'E',{c:RD,dx:14,t:[.15,.3],out:1}),Tx([3,6,8],'F',{c:RD,dx:14,t:[.2,.35],out:1}),
+ st('Mesma projetante',6,[Fx('<b>Enunciado da apostila (p. 28):</b> 1. Representar a distância entre os pontos dados. u mm · c) E(30,60,100) F(30,60,80)',{t:[0,.1],out:1}),PIq(0,7,3,9,{t:[0,.2]}),Dt([3,6,10],{t:[.15,.3],out:1}),Dt([3,6,8],{t:[.2,.35],out:1}),Tx([3,6,10],'E',{c:RD,dx:14,t:[.15,.3],out:1}),Tx([3,6,8],'F',{c:RD,dx:14,t:[.2,.35],out:1}),
   L([3,6,10],[3,6,0],{c:GR,w:.022,t:[.35,.6],out:1}),L([3,6,10],[3,6,8],{c:DV,w:.05,t:[.6,.8],out:1}),Tx([3,6,9],'dV',{c:DV,dx:-26,t:[.7,.85],out:1}),X(E,'',{t:[.6,.75]})],'E e F estão na mesma projetante: suas projeções coincidem.'),
  st('Épura',4,[Cam('top',{t:[0,.6]}),Tx(E,'E′(100) ≡ F′(80)',{c:BL,dy:-26,t:[.5,.8]})]),
  st('Distância',4,[Fx('Mesma projetante: <b class="cD">dH = 0</b>',{t:[0,.3]}),Fx('<b class="cG">d = dV = |80 − 100| = 20 mm</b>',{t:[.4,.7]})])]})}
@@ -1660,7 +1660,7 @@ SC.push({id:'p27c',g:G1,t:'Ex. 1c: E(30, 60, 100) e F(30, 60, 80)',pg:'p. 28 · 
 /* --- Exercício proposto 2, p. 27 --- */
 {const A=[0,0],B=mul(dg(15),8),u=nrm(B),n=prp(u),B1=add(B,mul(n,9));
 SC.push({id:'p27d',g:G1,t:'Ex. 2: dois pontos de um terreno',pg:'p. 28 · escala 1:100',box:[-1,9,-2,11.5],cam:'top',steps:[
- st('Dados',6,[X(A,'A′(26)',{t:[0,.15],dx:-40,dy:14}),X(B,'B′(17)',{t:[.15,.3],dx:8,dy:14}),L(A,B,{c:BL,w:.035,tool:'ruler',side:1,t:[.3,.7]}),Dm(A,B,-.8,'8 cm',{t:[.7,.9]}),
+ st('Dados',6,[Fx('<b>Enunciado da apostila (p. 28):</b> 2) Na planta de um terreno foram assinalados dois pontos, um de cota 26m e outro de cota 17m. Sabendo-se que o desenho está na escala 1:100 e que em planta a distância entre os pontos é de 8cm, determinar a distância entre os pontos.',{t:[0,.1],out:1}),X(A,'A′(26)',{t:[0,.15],dx:-40,dy:14}),X(B,'B′(17)',{t:[.15,.3],dx:8,dy:14}),L(A,B,{c:BL,w:.035,tool:'ruler',side:1,t:[.3,.7]}),Dm(A,B,-.8,'8 cm',{t:[.7,.9]}),
   Fx('Escala 1:100 → 1 cm no desenho = 1 m no terreno',{t:[.1,.25]}),Fx(dHtxt+': 8 cm → <b>8 m</b>',{t:[.75,.9]})]),
  st('dV na mesma escala',3,[Fx(dVtxt+': 26 − 17 = 9 m → <b>9 cm</b> no desenho',{t:[0,.4]})]),
  st('Esquadro: perpendicular por B′',5,[L(B,add(B,mul(n,9.6)),{c:GR,w:.02,tool:'esq',base:u,t:[0,1]})]),
@@ -1747,15 +1747,15 @@ SC.push({id:'soh',g:G3,t:'Lembrete do ensino médio: SOH CAH TOA',pg:'trigonomet
 
 /* --- p. 32: exercício --- */
 {const A=[5,2],B=[9,4],a=2,b=5,F=Fr(A,B,1),dh=F.d,u=F.u,n=F.n,A1=F.E(0,a),B1=F.E(dh,b),sT=-dh*a/(b-a),Tp=F.E(sT),cO=s=>a+s*(b-a)/dh;const ax=i=>String(i);
-SC.push({id:'p32',g:G3,t:'Exercício: inclinação, VG, ρ e declive de r(A, B)',pg:'p. 32 · u = cm',box:[0,12,-1.6,9,5],cam:'home',steps:[
- st('No espaço: r, r′ e o plano α',6,[PIq(-.5,12.5,-1,9.5,{t:[0,.15],out:2.2}),Dt(()=>F.P(0,a),{t:[.1,.2],out:2.2}),Dt(()=>F.P(dh,b),{t:[.12,.22],out:2.2}),Tx(()=>F.P(0,a),()=>V.phi>.7?'A′₁':'A',{c:RD,dx:-18,dy:-12,t:[.1,.2],out:2.2}),Tx(()=>F.P(dh,b),()=>V.phi>.7?'B′₁':'B',{c:RD,dx:14,dy:-12,t:[.12,.22],out:2.2}),
+SC.push({id:'p32',g:G3,t:'Exercício da p. 32: inclinação, VG, ρ e declive',pg:'p. 32 · u = cm',box:[0,12,-1.6,9,5],cam:'home',steps:[
+ st('No espaço: r, r′ e o plano α',6,[Fx('<b>Enunciado da apostila (p. 32):</b> Obter a inclinação da reta r(A,B) e a VG do segmento AB. Obter seu coeficiente de redução e seu declive.',{t:[0,.1],out:3}),PIq(-.5,12.5,-1,9.5,{t:[0,.15],out:2.2}),Dt(()=>F.P(0,a),{t:[.1,.2],out:2.2}),Dt(()=>F.P(dh,b),{t:[.12,.22],out:2.2}),Tx(()=>F.P(0,a),()=>V.phi>.7?'A′₁':'A',{c:RD,dx:-18,dy:-12,t:[.1,.2],out:2.2}),Tx(()=>F.P(dh,b),()=>V.phi>.7?'B′₁':'B',{c:RD,dx:14,dy:-12,t:[.12,.22],out:2.2}),
   L(()=>F.P(sT,0),()=>F.P(6.8,cO(6.8)),{c:RD,w:.04,t:[.2,.45],out:2.2}),L(()=>F.P(0,a),A,{c:GR,w:.02,t:[.4,.5],out:2.2}),L(()=>F.P(dh,b),B,{c:GR,w:.02,t:[.42,.52],out:2.2}),X(A,'A′(2)',{t:[.5,.58],dx:-8,dy:14,out:2.2}),X(B,'B′(5)',{t:[.58,.66],dx:-4,dy:14,out:2.2}),
   L(F.E(sT-.6),F.E(6.8),{c:BL,w:.035,tool:'ruler',side:-1,t:[.66,.9],out:2.2}),Pl([()=>F.P(sT-.8,0),()=>F.P(7,0),()=>F.P(7,6.2),()=>F.P(sT-.8,6.2)],{c:AL,op:.16,ro:1,t:[.85,1],out:2.2})]),
  st('Rebatimento: A′₁, B′₁ e θ′',7,[Var('phi',Math.PI/2,{t:[.05,.8]}),Dots(t=>F.P(0,0).add(new THREE.Vector3(n[0]*a*Math.sin(Math.PI/2*t),a*Math.cos(Math.PI/2*t),-n[1]*a*Math.sin(Math.PI/2*t))),{upto:()=>V.phi/(Math.PI/2),out:2.2}),
   Dots(t=>F.P(dh,0).add(new THREE.Vector3(n[0]*b*Math.sin(Math.PI/2*t),b*Math.cos(Math.PI/2*t),-n[1]*b*Math.sin(Math.PI/2*t))),{upto:()=>V.phi/(Math.PI/2),out:2.2}),
   Ag(Tp,dW(u),()=>F.P(sT+1,(b-a)/dh).sub(W(Tp)).normalize(),1.3,{lab:'θ′',t:[.8,1],out:2.2})],'É isto que a épura vai reproduzir com esquadro e compasso.'),
- st('Agora na épura: os dados',5,[Cam('top',{t:[0,.6]}),X(A,'A′(2)',{t:[.55,.7],tool:false,dx:-20,dy:34}),X(B,'B′(5)',{t:[.6,.75],tool:false,dx:14,dy:14}),L([1.75,.375],[11,5],{c:INK,w:.03,t:[.6,.85]}),Tx([11,5],'r′',{dx:12,dy:-10,t:[.75,.9]}),Fx('Dados da apostila: A′ com cota 2 e B′ com cota 5 · u = cm',{t:[.6,.75],out:3})]),
- st('dH e dV',5,[Dm(A,B,-.6,'dH',{c:DH,t:[0,.5]}),Fx(dHtxt+': com a régua, <b>dH ≈ 4,47 cm</b>',{t:[.3,.45],out:8}),Fx(dVtxt+' = 5 − 2 = <b>3 cm</b>',{t:[.55,.7],out:8})]),
+ st('Agora na épura: os dados',6,[Cam('top',{t:[0,.6]}),Ax(12,6,{lab:String,t:[.4,.6]}),X(A,'A′(2)',{t:[.55,.7],tool:false,dx:-20,dy:34}),X(B,'B′(5)',{t:[.6,.75],tool:false,dx:14,dy:14}),L([1.75,.375],[11,5],{c:INK,w:.03,t:[.6,.85]}),Tx([11,5],'r′',{dx:12,dy:-10,t:[.75,.9]}),Fx('Pelo quadriculado da figura: A′(2) em (5; 2) e B′(5) em (9; 4) · u = cm',{t:[.7,.85],out:4})]),
+ st('dH e dV',5,[Dm(A,B,-.6,'dH',{c:DH,t:[0,.5]}),Fx(dHtxt+': anda 4 em x e 2 em y → dH = √(4² + 2²) ≈ <b>4,47 cm</b> (confere com a régua)',{t:[.3,.45],out:8}),Fx(dVtxt+' = 5 − 2 = <b>3 cm</b>',{t:[.55,.7],out:8})]),
  st('Esquadro: perpendiculares a r′ por A′ e B′',8,[Fx('Por quê? Rebatemos o plano α, que contém r e é vertical. As projetantes AA′ e BB′ ficam <b>perpendiculares a r′</b>',{t:[0,.2],out:5}),L(A,add(A,mul(n,2.7)),{c:GR,w:.02,tool:'esq',base:u,t:[0,.48]}),L(B,add(B,mul(n,5.7)),{c:GR,w:.02,tool:'esq',base:u,t:[.52,1]})],'Régua apoiada em r′, esquadro deslizando sobre ela.'),
  st('Compasso: cotas 2 e 5',10,[Fx('<b>A′₁</b> = A rebatido: fica na perpendicular, a uma distância de A′ igual à <b>cota de A</b> → compasso com <b>2 cm</b>',{t:[0,.2],out:6}),Fx('<b>B′₁</b> = B rebatido: a distância de B′ é a <b>cota de B</b> → compasso com <b>5 cm</b>',{t:[.5,.65],out:6}),Arc(A,2,angOf(n)-14,angOf(n)+14,{meas:[.3,-1.2],t:[0,.46]}),X(A1,'A′₁',{t:[.44,.5],dx:-30,dy:-6}),Arc(B,5,angOf(n)-9,angOf(n)+9,{meas:[.3,-1.2],t:[.52,.96]}),X(B1,'B′₁',{t:[.94,1],dx:12,dy:-6})],'Abertura do compasso = cota, medida na régua.'),
  st('Régua: r₁ e a VG',7,[L(B1,add(Tp,mul(nrm(sb(Tp,B1)),.6)),{c:RD,w:.026,tool:'ruler',side:1,t:[0,.6]}),L(A1,B1,{c:VG,w:.055,t:[.6,.8]}),Dt(Tp,{c:INK,r:.08,t:[.6,.7]}),Tx(Tp,'T′',{dx:-30,dy:0,t:[.6,.7]}),Tx(lrp(A1,B1,.5),'VG',{c:VG,dx:-30,t:[.7,.85]}),
@@ -1772,7 +1772,7 @@ SC.push({id:'p33',g:G3,t:'Intervalo',pg:'p. 33',box:[-1.5,6,-2.5,2.5,5.5],cam:'h
  st('Dois pontos com desnível de 1 unidade',6,[Dt(()=>F.P(0,2),{t:[0,.15]}),Tx(()=>F.P(0,2),'A (cota 2)',{c:RD,dx:-60,dy:-12,t:[0,.15]}),Dt(()=>F.P(s(3),3),{t:[.1,.25]}),Tx(()=>F.P(s(3),3),'B (cota 3)',{c:RD,dx:14,dy:-14,t:[.1,.25]}),
   L(()=>F.P(0,2),A,{c:GR,w:.02,t:[.25,.4]}),L(()=>F.P(s(3),3),F.E(s(3)),{c:GR,w:.02,t:[.28,.42]}),X(A,'A′',{t:[.4,.5],dx:-8,dy:14}),X(F.E(s(3)),'B′',{t:[.5,.6],dx:-4,dy:14}),
   L(()=>F.P(0,2),()=>F.P(s(3),2),{c:DH,w:.04,t:[.6,.75]}),L(()=>F.P(s(3),2),()=>F.P(s(3),3),{c:DV,w:.04,t:[.75,.9]}),Tx(()=>F.P(s(3),2.5),'dV = 1',{c:DV,dx:34,t:[.8,.95]}),Tx(()=>F.P(s(3)/2,2),'dH',{c:DH,dy:16,t:[.7,.85]})]),
- st('Intervalo Iᵣ = A′B′',5,[L(A,F.E(s(3)),{c:RD,w:.06,t:[0,.4]}),Tx(lrp(A,F.E(s(3)),.5),'Iᵣ',{c:RD,dy:22,t:[.3,.5]}),Fx('<b>Intervalo</b>: distância horizontal entre dois pontos da reta cuja diferença de cotas é <b>1 unidade</b>',{t:[.3,.5]}),Fx('nesse caso, |b − a| = 1 → <b>Iᵣ = dH = A′B′</b>',{t:[.6,.8]})]),
+ st('Intervalo Iᵣ = A′B′',5,[L(A,F.E(s(3)),{c:RD,w:.06,t:[0,.4]}),Tx(lrp(A,F.E(s(3)),.5),'Iᵣ',{c:RD,dy:22,t:[.3,.5]}),Fx('<b>Intervalo</b>: distância horizontal entre dois pontos da reta cuja diferença de cotas é <b>1 unidade</b>',{t:[.3,.5]}),Fx('aqui A e B têm desnível 1, por isso Iᵣ = A′B′ · num trecho com desnível maior, Iᵣ é só uma <b>parte</b> de dH',{t:[.6,.8]})]),
  st('Intervalo e declive',6,[Fx('tg θ = '+fr('dV','dH')+' = '+fr('1','A′B′'),{t:[0,.25]}),Fx('<b>Iᵣ = '+fr('1','tg θ')+'</b>: o declive é o inverso do intervalo',{t:[.3,.55]}),Fx('ex.: tg θ = 0,75 → Iᵣ = 1/0,75 ≈ 1,33',{t:[.6,.8]}),Fx('se o trecho tem desnível 3, ele contém <b>3 intervalos</b>: Iᵣ = dH ÷ 3',{t:[.82,1]})]),
  st('Equidistância',6,[...[4,5].map((c,i)=>[Dt(()=>F.P(s(c),c),{t:[i*.2,.15+i*.2]}),L(()=>F.P(s(c),c),F.E(s(c)),{c:GR,w:.02,t:[.1+i*.2,.25+i*.2]}),X(F.E(s(c)),'',{t:[.25+i*.2,.35+i*.2]})]).flat(),
   ...[2,3,4,5].map((c,i)=>Tx(F.E(s(c)),'('+c+')',{c:BL,dx:-8,dy:14,t:[.65,.8]})),Fx('as cotas inteiras ficam a <b>Iᵣ</b> uma da outra · a equidistância é um múltiplo do intervalo',{t:[.75,.95]})])]})}
@@ -1790,7 +1790,7 @@ SC.push({id:'talesA',g:G3,t:'Tales com régua, compasso e esquadros',pg:'como o 
 /* --- p. 33: exercício (Thales) --- */
 {const A=[5,2],B=[9,4],u=nrm(sb(B,A)),ry=dg(-10),k=1.5,M=[1,2,3].map(i=>add(A,mul(ry,k*i))),Q=[1,2].map(i=>lrp(A,B,i/3));
 SC.push({id:'p33x',g:G3,t:'Exercício: representar o intervalo de r(A, B)',pg:'p. 33 · u = cm',box:[0,12,-1,6],cam:'top',steps:[
- st('Dados',5,[Ax(12,6,{lab:String,t:[0,.25]}),X(A,'A′(5)',{t:[.25,.4],tool:false,dx:-8,dy:-28}),X(B,'B′(2)',{t:[.3,.45],tool:false,dx:-4,dy:-28}),L([1.75,.375],[11,5],{c:INK,w:.03,t:[.4,.7]}),Tx([11,5],'r′',{dx:12,dy:-10,t:[.6,.8]}),
+ st('Dados',5,[Fx('<b>Enunciado da apostila (p. 33):</b> Representar o intervalo da reta dada r(A,B)',{t:[0,.1],out:1}),Ax(12,6,{lab:String,t:[0,.25]}),X(A,'A′(5)',{t:[.25,.4],tool:false,dx:-8,dy:-28}),X(B,'B′(2)',{t:[.3,.45],tool:false,dx:-4,dy:-28}),L([1.75,.375],[11,5],{c:INK,w:.03,t:[.4,.7]}),Tx([11,5],'r′',{dx:12,dy:-10,t:[.6,.8]}),
   Fx('A cota desce de 5 para 2: desnível <b class="cV">dV = 3</b>',{t:[.6,.75]}),Fx('o trecho A′B′ contém <b>3 intervalos</b> → dividir A′B′ em 3 partes iguais (Tales)',{t:[.8,.95]})]),
  st('Semirreta auxiliar por A′',4,[L(A,add(A,mul(ry,5.3)),{c:GR,w:.02,tool:'ruler',side:-1,t:[0,1]})],'Qualquer direção serve, desde que forme ângulo com r′.'),
  st('Compasso: 3 aberturas iguais',9,[...[0,1,2].map(i=>[Arc(i?M[i-1]:A,k,-22,2,{t:[i/3,(i+.9)/3]}),X(M[i],String(4-i),{lc:'var(--mu)',t:[(i+.82)/3,(i+1)/3],dx:-4,dy:14,s:.11})]).flat()],'Qualquer abertura serve: o que importa é que as três sejam iguais.'),
@@ -1808,7 +1808,7 @@ SC.push({id:'p34',g:G3,t:'Escala de declive: graduar a reta',pg:'p. 34',box:[-1,
 /* --- p. 34 a) --- */
 {const A=[2,3],u=dg(-27),dh=2.9,B=add(A,mul(u,dh)),ry=dg(15),z=add(A,mul(ry,-1.3)),rd=[2,3,4,5,6,6.2],M=rd.map(r=>add(A,mul(ry,r-1.3))),K=M[5],Q=rd.map(r=>lrp(A,B,(r-1.3)/4.9));
 SC.push({id:'p34a',g:G3,t:'Exercício a): graduar r(A, B)',pg:'p. 34 · u = cm',box:[1,8,.3,5.6],cam:'top',steps:[
- st('Dados',5,[X(A,'A′(1,3)',{t:[0,.2],tool:false,dx:-60,dy:-12}),X(B,'B′(6,2)',{t:[.1,.3],tool:false,dx:-18,dy:14}),L(add(A,mul(u,-.7)),add(B,mul(u,.7)),{c:INK,w:.03,t:[.2,.5]}),Tx(add(B,mul(u,.7)),'r′',{dx:12,t:[.4,.6]}),
+ st('Dados',5,[Fx('<b>Enunciado da apostila (p. 34):</b> Graduar a reta r definida pelos pontos A e B. A unidade é o cm. · a)',{t:[0,.1],out:1}),X(A,'A′(1,3)',{t:[0,.2],tool:false,dx:-60,dy:-12}),X(B,'B′(6,2)',{t:[.1,.3],tool:false,dx:-18,dy:14}),L(add(A,mul(u,-.7)),add(B,mul(u,.7)),{c:INK,w:.03,t:[.2,.5]}),Tx(add(B,mul(u,.7)),'r′',{dx:12,t:[.4,.6]}),
   Fx('A′(1,3) quer dizer <b>cota 1,3</b> (não são coordenadas)',{t:[.4,.55]}),Fx('cotas inteiras entre 1,3 e 6,2: <b>2, 3, 4, 5 e 6</b> · dV = 6,2 − 1,3 = 4,9',{t:[.6,.8]})]),
  st('Régua na semirreta auxiliar: 1,3 em A′',5,[Rul(A,add(A,mul(ry,5)),{zero:z,side:1,t:[0,1]}),L(A,add(A,mul(ry,5.3)),{c:GR,w:.02,t:[.2,.7]}),Fx('a marca 1,3 cm da régua fica em A′: a leitura da régua passa a ser a <b>cota</b>',{t:[.4,.6]})]),
  st('Marcar 2, 3, 4, 5, 6 e 6,2',7,[Rul(A,add(A,mul(ry,5)),{zero:z,side:1,t:[0,1]}),...rd.map((r,i)=>X(M[i],String(r).replace('.',','),{lc:'var(--mu)',s:.1,dx:-6,dy:-24,t:[.05+i*.15,.18+i*.15]}))]),
@@ -1819,7 +1819,7 @@ SC.push({id:'p34a',g:G3,t:'Exercício a): graduar r(A, B)',pg:'p. 34 · u = cm',
 /* --- p. 34 b) --- */
 {const A=[3,5],B=[7,2],ry=[1,0],rd=[.4,1.4,2.4,3.4,4.4,5],cs=['3','2','1','0','−1','−1,6'],M=rd.map(r=>add(A,mul(ry,r))),K=M[5],Q=rd.map(r=>lrp(A,B,r/5));
 SC.push({id:'p34b',g:G3,t:'Exercício b): A(3; 5; 3,4) e B(7; 2; −1,6)',pg:'p. 34 · u = cm',box:[0,9,-.4,7],cam:'top',steps:[
- st('Dados',5,[Ax(9,7,{lab:String,t:[0,.25]}),L([3,0],A,{c:GR,w:.012,dash:10,t:[.2,.35]}),L([0,5],A,{c:GR,w:.012,dash:6,t:[.2,.35]}),X(A,'A′(3,4)',{t:[.35,.45],dx:-60,dy:-10}),L([7,0],B,{c:GR,w:.012,dash:4,t:[.45,.55]}),L([0,2],B,{c:GR,w:.012,dash:14,t:[.45,.55]}),X(B,'B′(−1,6)',{t:[.55,.65],dx:8,dy:6}),
+ st('Dados',5,[Fx('<b>Enunciado da apostila (p. 34):</b> Graduar a reta r definida pelos pontos A e B. A unidade é o cm. · b) A(3 ; 5; 3,4) B(7 ; 2 ; -1,6)',{t:[0,.1],out:1}),Ax(9,7,{lab:String,t:[0,.25]}),L([3,0],A,{c:GR,w:.012,dash:10,t:[.2,.35]}),L([0,5],A,{c:GR,w:.012,dash:6,t:[.2,.35]}),X(A,'A′(3,4)',{t:[.35,.45],dx:-60,dy:-10}),L([7,0],B,{c:GR,w:.012,dash:4,t:[.45,.55]}),L([0,2],B,{c:GR,w:.012,dash:14,t:[.45,.55]}),X(B,'B′(−1,6)',{t:[.55,.65],dx:8,dy:6}),
   L(add(A,mul(nrm(sb(B,A)),-.8)),add(B,mul(nrm(sb(B,A)),.8)),{c:INK,w:.03,tool:'ruler',t:[.65,1]}),Fx('x e y localizam A′ e B′; o terceiro número é a cota',{t:[.5,.65]})]),
  st('Régua na semirreta auxiliar',6,[Rul(A,add(A,[5.5,0]),{zero:A,side:1,t:[0,1]}),...rd.map((r,i)=>X(M[i],cs[i],{lc:'var(--mu)',s:.1,dx:-6,dy:-24,t:[.1+i*.14,.2+i*.14]})),Fx('leitura da régua = 3,4 − cota: marcas em 0,4 · 1,4 · 2,4 · 3,4 · 4,4 e 5,0',{t:[.1,.3]})]),
  st('Régua: une a última marca a B′',4,[L(K,B,{c:GR,w:.02,tool:'ruler',side:-1,t:[0,1]})]),
@@ -1829,7 +1829,7 @@ SC.push({id:'p34b',g:G3,t:'Exercício b): A(3; 5; 3,4) e B(7; 2; −1,6)',pg:'p.
 /* --- p. 35: proposto 1a (traço) --- */
 {const A=[1,2],B=[5,3],a=4,b=-1,u=nrm(sb(B,A)),n=prp(u),dh=len(sb(B,A)),A1=add(A,mul(n,a)),B1=add(B,mul(n,b)),Tp=add(A,mul(u,dh*a/(a-b)));
 SC.push({id:'p35a',g:G4,t:'Proposto 1a: traço de r(A, B) sobre π′',pg:'p. 35 · posição aproximada da figura',box:[-.5,7,.2,6.6],cam:'top',steps:[
- st('Dados',4,[X(A,'A′(4)',{t:[0,.2],tool:false,dx:-12,dy:14}),X(B,'B′(−1)',{t:[.1,.3],tool:false,dx:-8,dy:-28}),L(add(A,mul(u,-1)),add(B,mul(u,1.2)),{c:INK,w:.03,t:[.25,.55]}),Tx(add(B,mul(u,1.2)),'r′',{dx:12,t:[.5,.6]}),Fx('<b>traço</b> de r sobre π′: o ponto da reta de <b>cota 0</b>',{t:[.55,.75]}),Fx('cotas 4 e −1 têm sinais opostos: o traço está entre A′ e B′',{t:[.75,.95]})]),
+ st('Dados',4,[Fx('<b>Enunciado da apostila (p. 35):</b> 1) Encontrar o traço de r sobre π′. u cm · a) r(A,B)',{t:[0,.1],out:1}),X(A,'A′(4)',{t:[0,.2],tool:false,dx:-12,dy:14}),X(B,'B′(−1)',{t:[.1,.3],tool:false,dx:-8,dy:-28}),L(add(A,mul(u,-1)),add(B,mul(u,1.2)),{c:INK,w:.03,t:[.25,.55]}),Tx(add(B,mul(u,1.2)),'r′',{dx:12,t:[.5,.6]}),Fx('<b>traço</b> de r sobre π′: o ponto da reta de <b>cota 0</b>',{t:[.55,.75]}),Fx('cotas 4 e −1 têm sinais opostos: o traço está entre A′ e B′',{t:[.75,.95]})]),
  st('Esquadro: perpendiculares a r′',8,[L(A,add(A,mul(n,4.6)),{c:GR,w:.02,tool:'esq',base:u,t:[0,.48]}),L(B,add(B,mul(n,-1.7)),{c:GR,w:.02,tool:'esq',base:u,t:[.52,1]})],'A cota negativa vai para o lado oposto.'),
  st('Compasso: 4 e 1',9,[Arc(A,4,angOf(n)-10,angOf(n)+10,{meas:[-.3,.4],t:[0,.46]}),X(A1,'A′₁',{t:[.44,.5],dx:12,dy:-6}),Arc(B,1,angOf(mul(n,-1))-20,angOf(mul(n,-1))+20,{meas:[-.3,.4],t:[.52,.96]}),X(B1,'B′₁',{t:[.94,1],dx:12,dy:0})]),
  st('Régua: A′₁B′₁ corta r′ no traço',6,[L(A1,B1,{c:RD,w:.035,tool:'ruler',side:1,t:[0,.65]}),Dt(Tp,{c:INK,r:.09,t:[.65,.75]}),Tx(Tp,'T′(0)',{dx:16,dy:-14,t:[.65,.8]}),Fx('T′ é o traço: cota 0',{t:[.7,.8]}),Fx('confere (Tales): A′T′ = '+fr('4','4 + 1')+' de A′B′',{t:[.82,.95]})])]})}
@@ -1837,7 +1837,7 @@ SC.push({id:'p35a',g:G4,t:'Proposto 1a: traço de r(A, B) sobre π′',pg:'p. 35
 /* --- p. 35: proposto 1b --- */
 {const C=[3,2],D=[6,4],c=2,d=5,u=nrm(sb(D,C)),n=prp(u),dh=len(sb(D,C)),C1=add(C,mul(n,c)),D1=add(D,mul(n,d)),Tp=add(C,mul(u,-dh*c/(d-c)));
 SC.push({id:'p35b',g:G4,t:'Proposto 1b: traço de r(C, D), C(3, 2, 2) e D(6, 4, 5)',pg:'p. 35 · u = cm',box:[0,7.5,-1.6,8.6],cam:'top',steps:[
- st('Dados',5,[Ax(7,8,{lab:String,t:[0,.25]}),X(C,'C′(2)',{t:[.25,.4],dx:-6,dy:14}),X(D,'D′(5)',{t:[.4,.55],dx:-6,dy:14}),L(add(Tp,mul(u,-.6)),add(D,mul(u,1)),{c:INK,w:.03,tool:'ruler',side:1,t:[.55,1]}),Fx('cotas 2 e 5 com o mesmo sinal: o traço fica fora de C′D′, do lado da menor cota',{t:[.7,.9]})]),
+ st('Dados',5,[Fx('<b>Enunciado da apostila (p. 35):</b> 1) Encontrar o traço de r sobre π′. u cm · b) r(C,D), C(3, 2, 2) D(6, 4, 5)',{t:[0,.1],out:1}),Ax(7,8,{lab:String,t:[0,.25]}),X(C,'C′(2)',{t:[.25,.4],dx:-6,dy:14}),X(D,'D′(5)',{t:[.4,.55],dx:-6,dy:14}),L(add(Tp,mul(u,-.6)),add(D,mul(u,1)),{c:INK,w:.03,tool:'ruler',side:1,t:[.55,1]}),Fx('cotas 2 e 5 com o mesmo sinal: o traço fica fora de C′D′, do lado da menor cota',{t:[.7,.9]})]),
  st('Esquadro: perpendiculares a r′',8,[L(C,add(C,mul(n,2.6)),{c:GR,w:.02,tool:'esq',base:u,t:[0,.48]}),L(D,add(D,mul(n,5.6)),{c:GR,w:.02,tool:'esq',base:u,t:[.52,1]})]),
  st('Compasso: 2 e 5',9,[Arc(C,2,angOf(n)-14,angOf(n)+14,{meas:[.3,-1.2],t:[0,.46]}),X(C1,'C′₁',{t:[.44,.5],dx:-32,dy:-6}),Arc(D,5,angOf(n)-9,angOf(n)+9,{meas:[.3,-1.2],t:[.52,.96]}),X(D1,'D′₁',{t:[.94,1],dx:12,dy:-6})]),
  st('Régua: prolongar até r′',7,[L(D1,add(Tp,mul(nrm(sb(Tp,D1)),.5)),{c:RD,w:.03,tool:'ruler',side:1,t:[0,.65]}),Dt(Tp,{c:INK,r:.09,t:[.65,.75]}),Tx(Tp,'T′(0)',{dx:14,dy:14,t:[.65,.8]}),
@@ -1846,7 +1846,7 @@ SC.push({id:'p35b',g:G4,t:'Proposto 1b: traço de r(C, D), C(3, 2, 2) e D(6, 4, 
 /* --- p. 36: proposto 2 --- */
 {const A=[2,4],B=[4,2],a=3,b=7.5,u=nrm(sb(B,A)),n=prp(u),dh=len(sb(B,A)),A1=add(A,mul(n,a)),B1=add(B,mul(n,b)),Tp=add(A,mul(u,-dh*a/(b-a)));
 SC.push({id:'p36a',g:G4,t:'Proposto 2: ângulo θ de r(A, B) com π′',pg:'p. 36 · A(2; 4; 3), B(4; 2; 7,5) · u = cm',box:[0,10,-1.6,8],cam:'top',steps:[
- st('Dados',5,[Ax(10,8,{lab:String,t:[0,.25]}),X(A,'A′(3)',{t:[.25,.4],dx:-48,dy:-8}),X(B,'B′(7,5)',{t:[.4,.55],dx:-10,dy:14}),L(add(Tp,mul(u,-.5)),add(B,mul(u,1)),{c:INK,w:.03,tool:'ruler',side:-1,t:[.55,1]})]),
+ st('Dados',5,[Fx('<b>Enunciado da apostila (p. 36):</b> 2) Obter o ângulo θ que a reta dada r(A,B) forma com π′, sendo dados A(2; 4; 3) e B(4; 2; 7,5). A unidade é o centímetro.',{t:[0,.1],out:1}),Ax(10,8,{lab:String,t:[0,.25]}),X(A,'A′(3)',{t:[.25,.4],dx:-48,dy:-8}),X(B,'B′(7,5)',{t:[.4,.55],dx:-10,dy:14}),L(add(Tp,mul(u,-.5)),add(B,mul(u,1)),{c:INK,w:.03,tool:'ruler',side:-1,t:[.55,1]})]),
  st('Esquadro: perpendiculares',8,[L(A,add(A,mul(n,3.6)),{c:GR,w:.02,tool:'esq',base:u,t:[0,.48]}),L(B,add(B,mul(n,8.1)),{c:GR,w:.02,tool:'esq',base:u,t:[.52,1]})]),
  st('Compasso: 3 e 7,5',9,[Arc(A,3,angOf(n)-12,angOf(n)+12,{meas:[.3,-1.2],t:[0,.46]}),X(A1,'A′₁',{t:[.44,.5],dx:-32,dy:-6}),Arc(B,7.5,angOf(n)-7,angOf(n)+7,{meas:[.3,-1.2],t:[.52,.96]}),X(B1,'B′₁',{t:[.94,1],dx:12,dy:-6})]),
  st('Régua: r₁ até r′',6,[L(B1,add(Tp,mul(nrm(sb(Tp,B1)),.4)),{c:RD,w:.03,tool:'ruler',side:1,t:[0,.65]}),L(A1,B1,{c:VG,w:.05,t:[.65,.8]}),Dt(Tp,{c:INK,r:.08,t:[.65,.75]}),Tx(Tp,'T′',{dx:-16,dy:-12,t:[.65,.8]})]),
@@ -1855,7 +1855,7 @@ SC.push({id:'p36a',g:G4,t:'Proposto 2: ângulo θ de r(A, B) com π′',pg:'p. 3
 /* --- p. 36: proposto 3 --- */
 {const A=[4,3],B=[6,5],a=2,u=nrm(sb(B,A)),n=prp(u),dh=len(sb(B,A)),A1=add(A,mul(n,a)),d60=add(mul(u,.5),mul(n,Math.sqrt(3)/2)),k=dh/.5,B1=add(A1,mul(d60,k)),bb=a+dh*Math.sqrt(3);
 SC.push({id:'p36b',g:G4,t:'Proposto 3: reta com θ = 60°, cota de B',pg:'p. 36 · A(4, 3, 2), B(6, 5, ?) · u = cm',box:[0,7.5,-1.6,10.6],cam:'top',steps:[
- st('Dados',5,[Ax(7,10,{lab:String,t:[0,.25]}),X(A,'A′(2)',{t:[.25,.4],dx:-8,dy:14}),X(B,'B′(?)',{t:[.4,.55],dx:-6,dy:14}),L(add(A,mul(u,-1.5)),add(B,mul(u,1)),{c:INK,w:.03,tool:'ruler',side:1,t:[.55,1]}),Fx('θ = 60° · procuramos a cota <i>b</i> de B',{t:[.6,.8]})]),
+ st('Dados',5,[Fx('<b>Enunciado da apostila (p. 36):</b> 3) Representar a reta r que passe pelos pontos dados A(4,3,2) e B(6,5,?) e forme ângulo dado θ=60º com π′. Obter a cota do ponto B. A unidade é o centímetro.',{t:[0,.1],out:1}),Ax(7,10,{lab:String,t:[0,.25]}),X(A,'A′(2)',{t:[.25,.4],dx:-8,dy:14}),X(B,'B′(?)',{t:[.4,.55],dx:-6,dy:14}),L(add(A,mul(u,-1.5)),add(B,mul(u,1)),{c:INK,w:.03,tool:'ruler',side:1,t:[.55,1]}),Fx('θ = 60° · procuramos a cota <i>b</i> de B',{t:[.6,.8]})]),
  st('Rebater A: esquadro e compasso',9,[L(A,add(A,mul(n,2.6)),{c:GR,w:.02,tool:'esq',base:u,t:[0,.4]}),Arc(A,2,angOf(n)-14,angOf(n)+14,{meas:[.3,-1.2],t:[.42,.95]}),X(A1,'A′₁',{t:[.93,1],dx:-32,dy:-4})]),
  st('Paralela a r′ por A′₁',5,[L(A1,add(A1,mul(u,3.4)),{c:DH,w:.022,tool:'esq',base:n,t:[0,1]}),Tx(add(A1,mul(u,1.6)),'dH',{c:DH,dx:10,dy:16,t:[.85,1]})],'Perpendicular a A′A′₁ é o mesmo que paralela a r′.'),
  st('Esquadro de 60°',6,[L(A1,add(A1,mul(d60,6.6)),{c:RD,w:.03,tool:'esq',base:u,t:[0,1]}),Ag(A1,u,d60,.9,{lab:'60°',t:[.8,1]})],'O esquadro de 30° e 60° dá o ângulo direto.'),
@@ -1961,13 +1961,11 @@ const RIGHT=(svg,y=250)=>`<div style="left:${PX(1060)};top:${PX(y)};width:${PX(7
 SC.push({id:'trigI',g:G3,t:'Trigonometria no triângulo retângulo',pg:'lembrete do ensino médio',steps:[
  st('O que é trigonometria',3,[],'Relações entre ângulos e lados do triângulo retângulo.'),
  st('Os lados do triângulo retângulo',3,[],'Hipotenusa, cateto oposto e cateto adjacente.'),
- st('Seno, cosseno e tangente',3,[],'Três razões entre os lados.'),
- st('Relações entre eles',3,[],'tg = sen ÷ cos e sen² + cos² = 1.')],
+ st('Seno, cosseno e tangente',3,[],'Três razões entre os lados.')],
  sl:`<div class="stg">${HEAD('Elementos da reta    /    Lembrete','Ensino médio','Trigonometria')}
  ${E('bd',136,290,'A trigonometria estuda as relações entre os <b>ângulos</b> e os <b>lados</b> do <b>triângulo retângulo</b>, o que tem um ângulo de 90°.',{w:880,s:1})}
  ${E('sm',136,460,'<b>Hipotenusa</b>: o lado maior, oposto ao ângulo reto.<br><b>Cateto oposto</b>: o lado em frente ao ângulo θ.<br><b>Cateto adjacente</b>: o lado encostado em θ.',{w:880,s:2})}
  ${E('fm',136,630,'sen θ = <b>oposto / hipotenusa</b>',{s:3})}${E('fm',136,700,'cos θ = <b>adjacente / hipotenusa</b>',{s:3})}${E('fm',136,770,'tg θ = <b>oposto / adjacente</b>',{s:3})}
- ${E('pr',136,880,'Relações: tg θ = sen θ / cos θ · sen²θ + cos²θ = 1 · hipotenusa² = oposto² + adjacente² (Pitágoras)',{w:1650,s:4})}
  ${RIGHT(`<svg viewBox="0 0 760 600" style="width:100%;height:auto" role="img" aria-label="Triângulo retângulo com hipotenusa, cateto oposto e cateto adjacente ao ângulo θ">
  <path d="M640 480 h-34 v-34 h34" fill="none" stroke="#101820" stroke-width="2"/>
  <line x1="80" y1="480" x2="640" y2="480" stroke="#5E5E5E" stroke-width="8" stroke-linecap="round"/>
@@ -2017,18 +2015,18 @@ SC.push({id:'incl',g:G3,t:'Inclinação θ',pg:'p. 31',steps:[
  ${E('bd',136,300,'A inclinação é o menor ângulo θ que a reta forma com o plano de projeção π′.',{w:860,s:1})}
  ${E('fm',136,480,'tg θ = <b>dV / dH</b>',{s:2})}${E('sm',136,555,'oposto ÷ adjacente (o TOA)',{w:860,s:2})}
  ${E('fm',136,650,'θ = arctg (dV / dH)',{s:3})}
- ${E('bq',136,800,'Na escada: θ = arctg (3/4) ≈ 36,87°',{w:880,s:4})}${E('sm',136,870,'No desenho, θ aparece em verdadeira grandeza depois do rebatimento e pode ser medido com transferidor.',{w:880,s:4.3})}
+ ${E('bq',136,800,'Na escada: θ = arctg (3/4) ≈ 36,87°',{w:880,s:4})}
  ${RIGHT(TRI({ang:1}),230)}</div>`});
 SC.push({id:'arcS',g:G3,t:'Arco tangente',pg:'p. 31',steps:[
  st('A tangente: do ângulo ao número',3,[],'tg 36,87° = 0,75.'),
  st('O caminho de volta',3,[],'Temos o número, queremos o ângulo: arctg.'),
- st('Como a raiz desfaz o quadrado',3,[],'6² = 36 e √36 = 6.'),
- st('Na tabela de tangentes',4,[],'Procura 0,75 na coluna da tangente.')],
+ st('Na tabela de tangentes',4,[],'Procura 0,75 na linha da tangente e lê o ângulo.'),
+ st('Onde achar a tabela',3,[],'Tabela trigonométrica: fim dos livros de matemática do ensino médio, ou a cena Tabela de tangentes no fim do simulador.')],
  sl:`<div class="stg">${HEAD('Elementos da reta    /    Lembrete','Apostila   /   p. 31','Arco tangente: o caminho de volta')}
  ${E('bd',136,300,'A <b>tangente</b> recebe um ângulo e devolve um número.',{w:860,s:1})}
  ${E('bd',136,450,'Na projeção cotada é o contrário: temos o número (dV ÷ dH = 0,75) e queremos o ângulo. A pergunta é: <b>qual ângulo tem tangente 0,75?</b>',{w:860,s:2})}
- ${E('sm',136,690,'Uma desfaz a outra, como a raiz desfaz o quadrado: 6² = 36 e √36 = 6.',{w:860,s:3})}
- ${E('sm',136,800,'Na <b>tabela de tangentes</b>: procure 0,75 na linha da tangente e leia o ângulo em cima.',{w:1650,s:4})}${E('bd',136,860,'<table style="border-collapse:collapse;font-size:2.1cqw"><tr><th style="padding:.3cqw 1.2cqw;border:2px solid #BDE3FF;color:#005492">θ</th><td style="padding:.3cqw 1.2cqw;border:2px solid #BDE3FF;text-align:center">35°</td><td style="padding:.3cqw 1.2cqw;border:2px solid #BDE3FF;text-align:center">36°</td><td style="padding:.3cqw 1.2cqw;border:2px solid #BDE3FF;text-align:center;background:#FFE9A8;font-weight:700">36,87°</td><td style="padding:.3cqw 1.2cqw;border:2px solid #BDE3FF;text-align:center">37°</td><td style="padding:.3cqw 1.2cqw;border:2px solid #BDE3FF;text-align:center">38°</td><td style="padding:.3cqw 1.2cqw;border:2px solid #BDE3FF;text-align:center">45°</td></tr><tr><th style="padding:.3cqw 1.2cqw;border:2px solid #BDE3FF;color:#005492">tg θ</th><td style="padding:.3cqw 1.2cqw;border:2px solid #BDE3FF;text-align:center">0,700</td><td style="padding:.3cqw 1.2cqw;border:2px solid #BDE3FF;text-align:center">0,727</td><td style="padding:.3cqw 1.2cqw;border:2px solid #BDE3FF;text-align:center;background:#FFE9A8;font-weight:700">0,750</td><td style="padding:.3cqw 1.2cqw;border:2px solid #BDE3FF;text-align:center">0,754</td><td style="padding:.3cqw 1.2cqw;border:2px solid #BDE3FF;text-align:center">0,781</td><td style="padding:.3cqw 1.2cqw;border:2px solid #BDE3FF;text-align:center">1,000</td></tr></table>',{w:1650,s:4})}
+ ${E('sm',136,760,'Na <b>tabela de tangentes</b>: procure 0,75 na linha da tangente e leia o ângulo em cima.',{w:1650,s:3})}${E('bd',136,815,'<table style="border-collapse:collapse;font-size:2.1cqw"><tr><th style="padding:.3cqw 1.2cqw;border:2px solid #BDE3FF;color:#005492">θ</th><td style="padding:.3cqw 1.2cqw;border:2px solid #BDE3FF;text-align:center">35°</td><td style="padding:.3cqw 1.2cqw;border:2px solid #BDE3FF;text-align:center">36°</td><td style="padding:.3cqw 1.2cqw;border:2px solid #BDE3FF;text-align:center;background:#FFE9A8;font-weight:700">36,87°</td><td style="padding:.3cqw 1.2cqw;border:2px solid #BDE3FF;text-align:center">37°</td><td style="padding:.3cqw 1.2cqw;border:2px solid #BDE3FF;text-align:center">38°</td><td style="padding:.3cqw 1.2cqw;border:2px solid #BDE3FF;text-align:center">45°</td></tr><tr><th style="padding:.3cqw 1.2cqw;border:2px solid #BDE3FF;color:#005492">tg θ</th><td style="padding:.3cqw 1.2cqw;border:2px solid #BDE3FF;text-align:center">0,700</td><td style="padding:.3cqw 1.2cqw;border:2px solid #BDE3FF;text-align:center">0,727</td><td style="padding:.3cqw 1.2cqw;border:2px solid #BDE3FF;text-align:center;background:#FFE9A8;font-weight:700">0,750</td><td style="padding:.3cqw 1.2cqw;border:2px solid #BDE3FF;text-align:center">0,754</td><td style="padding:.3cqw 1.2cqw;border:2px solid #BDE3FF;text-align:center">0,781</td><td style="padding:.3cqw 1.2cqw;border:2px solid #BDE3FF;text-align:center">1,000</td></tr></table>',{w:1650,s:3})}
+ ${E('sm',136,955,'<b>Onde achar a tabela?</b> É a tabela trigonométrica, que vem no fim dos livros de matemática do ensino médio. A tabela completa, de 0° a 89°, também está no fim deste simulador.',{w:1650,s:4})}
  ${E('fm',1080,330,'36,87° <span style="color:#D4537E">→ tg →</span> 0,75',{s:1})}
  ${E('fm',1080,500,'0,75 <span style="color:#D4537E">→ arctg →</span> 36,87°',{s:2})}
  ${E('sm',1080,600,'por que tangente? Porque dV e dH, oposto e adjacente, são os lados que temos de cara.',{w:700,s:2.5})}
@@ -2047,35 +2045,28 @@ SC.push({id:'rhoS',g:G3,t:'Coeficiente de redução ρ (rô)',pg:'p. 31',steps:[
  <g data-s="1"><text x="0" y="60" font-size="32" font-weight="600" fill="#1D9E75">real (VG): 5 m</text><rect x="0" y="80" width="700" height="56" rx="8" fill="#1D9E75"/></g>
  <g data-s="1.4"><text x="0" y="230" font-size="32" font-weight="600" fill="#5E5E5E">na planta (dH): 4 m</text><rect x="0" y="250" width="560" height="56" rx="8" fill="#878787"/></g>
  <g data-s="3"><line x1="560" y1="230" x2="560" y2="330" stroke="#005492" stroke-width="3" stroke-dasharray="8 6"/><text x="580" y="290" font-size="40" font-weight="600" fill="#005492">80%</text></g></svg>`,300)}</div>`});
-{let mt='';for(let n=0;n<4;n++){const x=60+150*n,y=470-112.5*n;mt+=`<path d="M${x} ${y} H${x+150}" stroke="#878787" stroke-width="4" fill="none"/><path d="M${x+150} ${y} V${y-112.5}" stroke="#D85A30" stroke-width="5" fill="none"/><text x="${x+75}" y="${y+34}" font-size="24" fill="#5E5E5E" text-anchor="middle">1 m</text><text x="${x+160}" y="${y-48}" font-size="24" font-weight="600" fill="#D85A30">0,75 m</text>`}
+{let mt='';for(let n=0;n<4;n++){const x=60+150*n,y=470-112.5*n;mt+=`<g data-s="${(1.15+.18*n).toFixed(2)}"><path d="M${x} ${y} H${x+150}" stroke="#878787" stroke-width="4" fill="none"/><path d="M${x+150} ${y} V${y-112.5}" stroke="#D85A30" stroke-width="5" fill="none"/><text x="${x+75}" y="${y+34}" font-size="24" fill="#5E5E5E" text-anchor="middle">1 m</text><text x="${x+160}" y="${y-48}" font-size="24" font-weight="600" fill="#D85A30">0,75 m</text></g>`}
 SC.push({id:'decl',g:G3,t:'Declive',pg:'p. 31',steps:[
- st('O que é',4,[],'Quanto a reta sobe a cada 1 m na horizontal.'),
- st('Fórmula',4,[],'de = tg θ = dV ÷ dH.'),
- st('Na escada, metro a metro',5,[],'3 ÷ 4 = 0,75 = 75%: sobe 75 cm a cada metro.'),
- st('Outros exemplos',4,[],'0%, 10%, 75% e 100%.'),
+ st('A escada, metro a metro',5,[],'Anda 4 m e sobe 3 m: a cada 1 m andado, sobe 0,75 m.'),
+ st('O que é declive',4,[],'Quanto a reta sobe a cada 1 m na horizontal.'),
+ st('Fórmula',4,[],'de = tg θ = dV ÷ dH = 3 ÷ 4 = 0,75 = 75%.'),
  st('Inclinação × declive',4,[],'Inclinação é ângulo; declive é razão.')],
  sl:`<div class="stg lb2">${HEAD('Elementos da reta    /    3','Apostila   /   p. 31','Declive')}
- ${E('bd',136,300,'Quanto a reta sobe a cada 1 m que ela anda na horizontal.',{w:860,s:1})}
- ${E('fm',136,440,'de = tg θ = <b>dV / dH</b>',{s:2})}${E('sm',136,515,'subida ÷ caminho na horizontal (o TOA)',{w:860,s:2})}
- ${E('bq',136,610,'Na escada: 3 ÷ 4 = 0,75 = 75%',{w:880,s:3})}${E('sm',136,680,'Sobe 75 cm a cada 1 m andado.',{w:880,s:3.3})}
- ${E('sm',136,770,'<b style="color:#005492">0%</b> chão plano &nbsp;·&nbsp; <b style="color:#005492">10%</b> rampa suave<br><b style="color:#005492">75%</b> a nossa escada &nbsp;·&nbsp; <b style="color:#005492">100%</b> 45°',{w:900,s:4})}
- ${E('pr',136,930,'Inclinação é um ângulo (36,87°). Declive é uma razão (75%).',{w:1650,s:5})}
+ ${E('bq',136,300,'Na escada: anda 4 m e sobe 3 m',{w:880,s:1})}${E('sm',136,370,'Dividindo em trechos de 1 m na horizontal, cada trecho sobe 0,75 m.',{w:860,s:1.6})}
+ ${E('bd',136,490,'<b>Declive</b> é quanto a reta sobe a cada 1 m que ela anda na horizontal.',{w:860,s:2})}
+ ${E('fm',136,640,'de = tg θ = <b>dV / dH</b>',{s:3})}${E('fm',136,730,'3 ÷ 4 = <b>0,75 = 75%</b>',{s:3.3})}${E('sm',136,810,'sobe 75 cm a cada 1 m andado (o TOA)',{w:860,s:3.3})}
+ ${E('pr',136,930,'Inclinação é um ângulo (36,87°). Declive é uma razão (75%).',{w:1650,s:4})}
  ${RIGHT(`<svg viewBox="0 0 760 560" style="width:100%;height:auto" role="img" aria-label="A longarina anda 4 m e sobe 3 m: a cada 1 m sobe 0,75 m">
  <line x1="60" y1="470" x2="660" y2="20" stroke="#1D9E75" stroke-width="8" stroke-linecap="round"/>
  <text x="250" y="250" font-size="30" font-weight="600" fill="#1D9E75" text-anchor="end">longarina</text>
- <g data-s="3">${mt}</g>
- <text x="360" y="545" font-size="28" fill="#101820" text-anchor="middle" data-s="3.5">anda 4 m e sobe 3 m</text></svg>`,240)}</div>`})}
+ ${mt}
+ <text x="360" y="545" font-size="28" fill="#101820" text-anchor="middle" data-s="1">anda 4 m e sobe 3 m</text></svg>`,240)}</div>`})}
 
-{const OX=80,OY=560,L=400,HM=470,AN=[0,26.57,36.87,45,63.43,84.29],RW=[['0 m','0%','0°'],['0,5 m','50%','≈ 26,6°'],['0,75 m','75%','≈ 36,87°'],['1 m','100%','45°'],['2 m','200%','≈ 63,4°'],['10 m','1.000%','≈ 84,3°']];
+{const OX=80,OY=560,L=400,HM=470;
  const nf=(v,d)=>v.toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d}),ez2=u=>u<.5?2*u*u:1-2*(1-u)*(1-u),c01=u=>Math.max(0,Math.min(1,u)),rad=Math.PI/180;
- const mini=(x,r,pc,ang,sq)=>{const b=130,h=b*r,y=470;return `${sq?`<rect x="${x}" y="${y-h}" width="${b}" height="${h}" fill="none" stroke="#5E5E5E" stroke-width="2" stroke-dasharray="7 6"/>`:''}<polygon points="${x},${y} ${x+b},${y} ${x+b},${y-h}" fill="#BDE3FF" opacity=".45"/><line x1="${x}" y1="${y}" x2="${x+b}" y2="${y}" stroke="#878787" stroke-width="5"/><line x1="${x+b}" y1="${y}" x2="${x+b}" y2="${y-h}" stroke="#D85A30" stroke-width="5"/><line x1="${x}" y1="${y}" x2="${x+b}" y2="${y-h}" stroke="#1D9E75" stroke-width="6" stroke-linecap="round"/><path d="M${x+b-16} ${y} v-16 h16" fill="none" stroke="#101820" stroke-width="2"/><text x="${x+b/2}" y="${y+32}" font-size="22" fill="#5E5E5E" text-anchor="middle">1 m</text><text x="${x+b+10}" y="${y-h/2+8}" font-size="22" font-weight="600" fill="#D85A30">${nf(r,r%1?2:0)} m</text><text x="${x+b/2}" y="${y+80}" font-size="40" font-weight="600" fill="#005492" text-anchor="middle">${pc}</text>${ang?`<text x="${x+b/2}" y="${y+118}" font-size="26" fill="#D4537E" text-anchor="middle">${ang}</text>`:''}`};
- const svg=`<svg viewBox="0 0 760 640" style="width:100%;height:auto" role="img" aria-label="Triângulo de avanço e subida mostrando declive e inclinação">
- <g data-s="1" data-h="2">${mini(20,.75,'75%')}${mini(290,1,'100%')}${mini(560,2,'200%')}<text x="625" y="120" font-size="64" font-weight="700" fill="#D85A30" text-anchor="middle">?</text></g>
- <g data-s="7">${mini(20,.75,'75%','≈ 36,87°')}${mini(290,1,'100%','45°',1)}${mini(560,2,'200%','≈ 63,4°')}</g>
- <g data-s="2" data-h="7">
-  <g data-s="4" data-h="7"><line x1="${OX}" y1="${OY}" x2="${OX+440}" y2="${OY-440}" stroke="#5E5E5E" stroke-width="2.5" stroke-dasharray="9 7"/><text x="${OX+450}" y="${OY-448}" font-size="26" fill="#5E5E5E">45°</text></g>
-  <g data-s="2" data-h="3"><path d="M${OX} ${OY}${[0,1,2,3].map(n=>` H${OX+100*(n+1)} V${OY-75*(n+1)}`).join('')}" fill="none" stroke="#878787" stroke-width="3"/></g>
-  <g data-s="3.45" data-h="4"><rect x="${OX}" y="${OY-L}" width="${L}" height="${L}" fill="none" stroke="#5E5E5E" stroke-width="2.5" stroke-dasharray="9 7"/>
+ const svg=`<svg viewBox="0 0 760 640" style="width:100%;height:auto" role="img" aria-label="Triângulo de avanço e subida: subida igual ao avanço dá 45°; subida dobrada dá 63,4°">
+  <g data-s="2"><line x1="${OX}" y1="${OY}" x2="${OX+440}" y2="${OY-440}" stroke="#5E5E5E" stroke-width="2.5" stroke-dasharray="9 7"/><text x="${OX+450}" y="${OY-448}" font-size="26" fill="#5E5E5E">45°</text></g>
+  <g data-s="1.45" data-h="2"><rect x="${OX}" y="${OY-L}" width="${L}" height="${L}" fill="none" stroke="#5E5E5E" stroke-width="2.5" stroke-dasharray="9 7"/>
    <path d="M${OX} ${OY-110} A110 110 0 0 1 ${OX+110*Math.cos(45*rad)} ${OY-110*Math.sin(45*rad)}" fill="none" stroke="#005492" stroke-width="5"/><text x="${OX+22}" y="${OY-150}" font-size="28" font-weight="600" fill="#005492">45°</text>
    <text x="${OX+L/2}" y="${OY-L-16}" font-size="26" fill="#5E5E5E" text-anchor="middle">1 m</text><text x="${OX-16}" y="${OY-L/2}" font-size="26" fill="#5E5E5E" text-anchor="end">1 m</text></g>
   <polygon id="dqF" fill="#BDE3FF" opacity=".45"/>
@@ -2083,103 +2074,92 @@ SC.push({id:'decl',g:G3,t:'Declive',pg:'p. 31',steps:[
   <path id="dqR" fill="none" stroke="#101820" stroke-width="2"/><path id="dqA" fill="none" stroke="#D4537E" stroke-width="5"/>
   <circle id="dqO" r="8" fill="#101820"/><circle id="dqT" r="8" fill="#101820"/>
   <text id="dqTA" font-size="30" font-weight="600" fill="#D4537E"></text><text id="dqTB" font-size="28" font-weight="600" fill="#5E5E5E" text-anchor="middle"></text><text id="dqTV" font-size="28" font-weight="600" fill="#D85A30"></text>
-  <text id="dqSc" x="380" y="636" font-size="22" fill="#5E5E5E" text-anchor="middle"></text>
-  <g data-s="5" data-h="7"><text id="dqRd" x="0" y="30" font-size="34" font-weight="600" fill="#005492"></text></g>
- </g></svg>`;
- const td='padding:.25cqw 1.1cqw;text-align:center;border-bottom:2px solid #BDE3FF';
- const tab=`<table style="border-collapse:collapse;font:500 1.9cqw/1.25 Inter,sans-serif"><tr>${['Avanço','Subida','Declive','Ângulo'].map(h=>`<th style="${td};color:#005492">${h}</th>`).join('')}</tr>${RW.map((r,k)=>`<tr id="dqr${k}"><td style="${td}">1 m</td><td style="${td};color:#D85A30;font-weight:600">${r[0]}</td><td style="${td}">${r[1]}</td><td style="${td};color:#D4537E">${r[2]}</td></tr>`).join('')}</table>`;
+  <text id="dqSc" x="380" y="636" font-size="22" fill="#5E5E5E" text-anchor="middle"></text></svg>`;
  const tick=T=>{const g=id=>document.getElementById(id);if(!g('dqF'))return;
-  let th,mode='n',dH=1;
-  if(T<=2)th=36.87;else if(T<=3)th=36.87+(45-36.87)*ez2(c01((T-2)/.4));else if(T<=4)th=45+(63.43-45)*ez2(c01((T-3)/.5));
-  else if(T<=5){const sg=c01((T-4)/.94)*5,k=Math.min(4,Math.floor(sg)),f=sg-k;th=(sg>=5)?AN[5]:(f<.55?AN[k]:AN[k]+(AN[k+1]-AN[k])*ez2((f-.55)/.45));
-   let hi=0,dm=1e9;AN.forEach((a,i)=>{const d=Math.abs(a-th);if(d<dm){dm=d;hi=i}});RW.forEach((_,i)=>{const r=g('dqr'+i);if(r){r.style.background=i===hi?'#101820':'';r.style.color=i===hi?'#fff':''}})}
-  else {mode='v';const u=c01((T-5)/.8);dH=Math.max(0,1-ez2(u));if(u>=1)dH=0;th=Math.atan2(1,dH)/rad}
-  let b,h,sc=1;if(mode==='v'){b=L*dH;h=L}else{const r=Math.tan(th*rad);b=L;h=L*r;if(h>HM){sc=HM/h;b*=sc;h=HM}}
+  const th=T<=1?36.87+(45-36.87)*ez2(c01(T/.4)):45+(63.43-45)*ez2(c01((T-1)/.5));
+  const r=Math.tan(th*rad);let b=L,h=L*r,sc=1;if(h>HM){sc=HM/h;b*=sc;h=HM}
   const tx=OX+b,ty=OY-h,set=(id,o)=>{const e=g(id);for(const k in o)e.setAttribute(k,o[k])};
   set('dqF',{points:`${OX},${OY} ${tx},${OY} ${tx},${ty}`});set('dqB',{x1:OX,y1:OY,x2:tx,y2:OY});set('dqV',{x1:tx,y1:OY,x2:tx,y2:ty});set('dqH',{x1:OX,y1:OY,x2:tx,y2:ty});
-  set('dqO',{cx:OX,cy:OY});set('dqT',{cx:tx,cy:ty});
-  g('dqR').setAttribute('d',b>30&&h>30?`M${tx-22} ${OY} v-22 h22`:'');
-  const R=90,ex=OX+R*Math.cos(th*rad),ey=OY-R*Math.sin(th*rad);g('dqA').setAttribute('d',th>.5?`M${OX+R} ${OY} A${R} ${R} 0 0 0 ${ex.toFixed(1)} ${ey.toFixed(1)}`:'');
-  const lr=R+(th>70?62:44),la=th>70?th/2-10:th/2;set('dqTA',{x:OX+lr*Math.cos(la*rad),y:OY-lr*Math.sin(la*rad)+10});
-  const angTxt=(Math.abs(th-45)<.05||th>89.99)?nf(Math.round(th),0)+'°':Math.abs(th-36.87)<.05?'36,87°':'≈ '+nf(th,1)+'°';
-  g('dqTA').textContent=th>.5?angTxt:'';
-  const dVm=mode==='v'?1:Math.round(Math.tan(th*rad)*100)/100;set('dqTB',{x:OX+Math.max(b,60)/2+(mode==='v'?120:0),y:OY+44});g('dqTB').textContent=mode==='v'?'avanço dH = '+nf(dH,2)+' m':'avanço 1 m';
-  set('dqTV',{x:tx+16,y:OY-h/2+10});g('dqTV').textContent=nf(dVm,Math.abs(dVm%1)>.001?2:0)+' m';
-  g('dqSc').textContent=sc<.999?'desenho em escala reduzida':'';
-  const rd=g('dqRd');if(mode==='v')rd.textContent=dH>0?'1 ÷ '+nf(dH,2)+' = '+nf(1/dH*100,0)+'%':'1 ÷ 0: não existe';
-  else rd.textContent='declive '+nf(Math.round(Math.tan(th*rad)*100+1e-9),0)+'%';};
+  set('dqO',{cx:OX,cy:OY});set('dqT',{cx:tx,cy:ty});g('dqR').setAttribute('d',`M${tx-22} ${OY} v-22 h22`);
+  const R=90,ex=OX+R*Math.cos(th*rad),ey=OY-R*Math.sin(th*rad);g('dqA').setAttribute('d',`M${OX+R} ${OY} A${R} ${R} 0 0 0 ${ex.toFixed(1)} ${ey.toFixed(1)}`);
+  const lr=R+44;set('dqTA',{x:OX+lr*Math.cos(th/2*rad),y:OY-lr*Math.sin(th/2*rad)+10});
+  g('dqTA').textContent=Math.abs(th-45)<.05?'45°':Math.abs(th-36.87)<.05?'36,87°':'≈ '+nf(th,1)+'°';
+  const v=Math.round(r*100)/100;set('dqTB',{x:OX+b/2,y:OY+44});g('dqTB').textContent='avanço 1 m';
+  set('dqTV',{x:tx+16,y:OY-h/2+10});g('dqTV').textContent=nf(v,Math.abs(v%1)>.001?2:0)+' m';
+  g('dqSc').textContent=sc<.999?'desenho em escala reduzida':''};
  SC.push({id:'declQ',g:G3,t:'Por que 100% é 45°?',pg:'p. 31',tick,steps:[
-  st('A pergunta',3,[],'Como uma reta pode ter 200% de declive, se 100% parece o máximo?'),
-  st('A escada vista de lado',5,[],'Avança 1 m e sobe 0,75 m: 0,75 ÷ 1 = 75%, θ ≈ 36,87°.'),
-  st('Subida igual ao avanço',6,[],'1 ÷ 1 = 100%. Os catetos iguais formam um quadrado: a diagonal divide 90° em 45° e 45°.'),
-  st('E se a subida dobrar?',5,[],'2 ÷ 1 = 200%. θ ≈ 63,4°: passou de 45°, mas é menor que 90°.'),
-  st('Um metro de avanço, várias subidas',12,[],'0%, 50%, 75%, 100%, 200% e 1.000%: o ângulo nunca chega a 90°.'),
-  st('E na vertical?',8,[],'A subida fica fixa e o avanço diminui. Com dH = 0, não existe divisão: θ = 90°.'),
-  st('Para lembrar',4,[],'A referência é subida igual ao avanço: 100% = 45°.')],
+  st('Subida igual ao avanço: o quadrado',7,[],'1 ÷ 1 = 100%. Os catetos iguais completam um quadrado: a diagonal divide 90° em 45° e 45°.'),
+  st('Subida 2 para avanço 1',5,[],'2 ÷ 1 = 200%. θ ≈ 63,4°: passou de 45°, mas é menor que 90°.')],
   sl:`<div class="stg">${HEAD('Elementos da reta    /    3','Apostila   /   p. 31','Por que 100% é 45°?')}
-  ${E('bd',136,300,'O declive pode passar de 100%?',{w:860,s:1,h:2})}${E('sm',136,400,'Se 100% parece o máximo, como uma reta pode ter 200% de declive?',{w:820,s:1,h:2})}
-  ${E('bq',136,290,'A escada vista de lado',{w:880,s:2.12,h:3})}${E('sm',136,350,'Para o declive comparamos duas medidas: quanto ela sobe e quanto avança na horizontal.',{w:820,s:2.12,h:3})}
-  ${E('fm',136,480,'de = <b>dV / dH</b>',{s:2.12,h:3})}${E('fm',136,580,'0,75 ÷ 1 = <b>0,75 = 75%</b>',{s:2.3,h:3})}${E('sm',136,690,'tg θ = 0,75 → na tabela, θ ≈ 36,87°',{w:820,s:2.6,h:3})}
-  ${E('bq',136,290,'Subida igual ao avanço',{w:880,s:3.12,h:4})}${E('fm',136,380,'1 ÷ 1 = <b>1 = 100%</b>',{s:3.12,h:4})}
-  ${E('sm',136,490,'1 m por 1 m: os dois catetos são iguais e completam um quadrado.',{w:820,s:3.45,h:4})}
-  ${E('fm',136,610,'90° ÷ 2 = <b>45°</b>',{s:3.6,h:4})}${E('sm',136,710,'A diagonal divide o canto de 90° em dois ângulos iguais. Por isso tg 45° = 1: declive de 100% é inclinação de 45°.',{w:820,s:3.75,h:4})}
-  ${E('bq',136,290,'E se a subida dobrar?',{w:880,s:4.12,h:5})}${E('fm',136,380,'2 ÷ 1 = <b>2 = 200%</b>',{s:4.12,h:5})}${E('fm',136,490,'θ ≈ <b>63,4°</b>',{s:4.4,h:5})}
-  ${E('sm',136,600,'O ângulo passou de 45°, mas continua menor que 90°. Passar de 100% só quer dizer que a reta sobe mais do que anda.',{w:820,s:4.5,h:5})}
-  ${E('bq',136,290,'Um metro de avanço, várias subidas',{w:900,s:5.12,h:6})}${E('bd',136,370,tab,{w:880,s:5.12,h:6})}
-  ${E('sm',136,800,'O declive pode crescer muito; o ângulo vai chegando perto de 90°, sem chegar.',{w:860,s:5.5,h:6})}
-  ${E('bq',136,290,'E na vertical?',{w:880,s:6.12,h:7})}${E('sm',136,360,'Agora a subida fica fixa em 1 m e o avanço diminui. Quanto menor o divisor, maior o declive.',{w:820,s:6.12,h:7})}
-  ${E('fm',136,500,'de = 1 / <b>dH</b>',{s:6.12,h:7})}
-  ${E('sm',136,620,'Na vertical, dH = 0 e não existe divisão por zero: o declive cresce sem limite (tende ao infinito) e θ = 90°.',{w:820,s:6.8,h:7})}
-  ${E('bq',136,290,'A referência é subida igual ao avanço',{w:900,s:7.12})}
-  ${E('sm',136,370,'Subida igual ao avanço: declive de 100% e inclinação de 45°.<br>Subida maior que o avanço: passa de 100%, e o ângulo fica entre 45° e 90°.<br>Inclinação é ângulo; declive é razão.',{w:820,s:7.12})}
-  ${RIGHT(svg,230)}</div>`})}
+  ${E('bq',136,290,'Subida igual ao avanço',{w:880,s:1,h:2})}${E('sm',136,350,'A escada sobe 0,75 m a cada 1 m. Se a subida crescer até 1 m:',{w:820,s:1,h:2})}
+  ${E('fm',136,450,'1 ÷ 1 = <b>1 = 100%</b>',{s:1.3,h:2})}
+  ${E('sm',136,550,'1 m por 1 m: os dois catetos são iguais e o triângulo é metade de um quadrado.',{w:820,s:1.45,h:2})}
+  ${E('fm',136,670,'90° ÷ 2 = <b>45°</b>',{s:1.6,h:2})}${E('sm',136,760,'A diagonal do quadrado divide o canto de 90° em dois ângulos iguais. Por isso tg 45° = 1: declive de 100% é inclinação de 45°.',{w:820,s:1.75,h:2})}
+  ${E('bq',136,290,'E se a subida for 2 para 1 de avanço?',{w:880,s:2.12})}${E('fm',136,380,'2 ÷ 1 = <b>2 = 200%</b>',{s:2.12})}${E('fm',136,490,'θ ≈ <b>63,4°</b>',{s:2.4})}
+  ${E('sm',136,600,'O ângulo passou de 45°, mas continua menor que 90°. Declive acima de 100% só quer dizer que a reta sobe mais do que anda.',{w:820,s:2.5})}
+  <div style="left:${PX(1060)};top:${PX(230)};width:${PX(760)}">${svg}</div></div>`})}
 }
 
 {const RIGHT=(svg,y=250)=>`<div style="left:${PX(1060)};top:${PX(y)};width:${PX(760)}">${svg}</div>`;
  let st3='';for(let n=0;n<3;n++){const x=60+200*n,y=470-150*n;st3+=`<path d="M${x} ${y} H${x+200}" stroke="#878787" stroke-width="4" fill="none"/><path d="M${x+200} ${y} V${y-150}" stroke="#D85A30" stroke-width="5" fill="none"/><text x="${x+100}" y="${y+36}" font-size="26" font-weight="600" fill="#005492" text-anchor="middle">I = 1,33 m</text><text x="${x+212}" y="${y-65}" font-size="26" font-weight="600" fill="#D85A30">1 m</text>`}
  const cot=[2,3,4,5].map((c,n)=>`<circle cx="${60+200*n}" cy="${470-150*n}" r="9" fill="#101820"/><text x="${60+200*n-14}" y="${470-150*n-18}" font-size="26" fill="#101820" text-anchor="end">cota ${c}</text>`).join('');
 SC.push({id:'intS',g:G3,t:'Intervalo',pg:'p. 33',steps:[
- st('O que é',4,[],'Distância horizontal para a cota mudar 1 unidade.'),
- st('Fórmula',4,[],'I = 1 ÷ tg θ = dH ÷ dV: o inverso do declive.'),
- st('Na escada',5,[],'I = 4 ÷ 3 ≈ 1,33 m.'),
- st('Cuidado',4,[],'dH é o trecho inteiro; ele contém 3 intervalos.')],
+ st('O que é',4,[],'Distância horizontal em que a reta sobe 1 unidade de cota.'),
+ st('É só uma parte de dH',5,[],'dH = 4 m é o trecho todo, de A′(2) a B′(5): ele tem 3 intervalos.'),
+ st('Fórmula',4,[],'I = dH ÷ dV = 4 ÷ 3 ≈ 1,33 m.'),
+ st('Intervalo e declive',4,[],'I = 1 ÷ tg θ: o inverso do declive.')],
  sl:`<div class="stg">${HEAD('Elementos da reta    /    4','Apostila   /   p. 33','Intervalo')}
- ${E('bd',136,300,'É a distância horizontal entre dois pontos da reta cuja diferença de cotas é 1 unidade.',{w:880,s:1})}
- ${E('fm',136,500,'I = 1 / tg θ = <b>dH / dV</b>',{s:2})}${E('sm',136,575,'o inverso do declive',{w:860,s:2})}
- ${E('bq',136,670,'Na escada: I = 4 ÷ 3 ≈ 1,33 m',{w:880,s:3})}${E('sm',136,740,'A cada 1,33 m na planta, a longarina sobe 1 m.',{w:880,s:3.3})}
- ${E('pr',136,860,'Cuidado: dH = 4 m é o trecho inteiro, com 3 intervalos.',{w:1650,s:4})}${E('sm',136,930,'A equidistância das curvas de nível é sempre um múltiplo do intervalo.',{w:1650,s:4.3})}
- ${RIGHT(`<svg viewBox="0 0 760 560" style="width:100%;height:auto;overflow:visible" role="img" aria-label="A longarina sobe de 2 a 5 em três intervalos de 1,33 m">
+ ${E('bd',136,300,'O intervalo é a distância horizontal em que a reta sobe <b>1 unidade</b> de cota.',{w:880,s:1})}
+ ${E('bq',136,450,'Não é o dH inteiro: é um pedaço dele',{w:880,s:2})}${E('sm',136,515,'De A′(2) a B′(5) a reta sobe 3 m. O dH = 4 m é o trecho todo e tem <b>3 intervalos</b>, um para cada metro de subida.',{w:860,s:2.3})}
+ ${E('fm',136,670,'I = <b>dH / dV</b> = 4 / 3 ≈ <b>1,33 m</b>',{s:3})}${E('sm',136,745,'o dH dividido pelo número de unidades que a reta sobe',{w:860,s:3})}
+ ${E('pr',136,860,'I = 1 / tg θ: o inverso do declive (1 / 0,75 ≈ 1,33).',{w:1650,s:4})}${E('sm',136,930,'A equidistância das curvas de nível é sempre um múltiplo do intervalo.',{w:1650,s:4.3})}
+ ${RIGHT(`<svg viewBox="0 0 760 620" style="width:100%;height:auto;overflow:visible" role="img" aria-label="O trecho dH de 4 m da longarina dividido em 3 intervalos de 1,33 m">
  <line x1="60" y1="470" x2="660" y2="20" stroke="#1D9E75" stroke-width="8" stroke-linecap="round"/>
- <g data-s="1">${cot}</g><g data-s="3">${st3}</g></svg>`,250)}</div>`});
+ ${[2,3,4,5].map((c,n)=>`<circle cx="${60+200*n}" cy="${470-150*n}" r="9" fill="#101820"/><text x="${60+200*n-14}" y="${470-150*n-18}" font-size="26" fill="#101820" text-anchor="end">cota ${c}</text>`).join('')}
+ <g data-s="1"><path d="M60 470 H260" stroke="#D4537E" stroke-width="9" fill="none"/><path d="M260 470 V320" stroke="#D85A30" stroke-width="5" fill="none"/><text x="272" y="405" font-size="26" font-weight="600" fill="#D85A30">sobe 1</text><text x="160" y="455" font-size="30" font-weight="700" fill="#D4537E" text-anchor="middle">I</text></g>
+ <g data-s="2">${[1,2].map(n=>{const x=60+200*n,y=470-150*n;return `<path d="M${x} ${y} H${x+200}" stroke="#878787" stroke-width="4" fill="none"/><path d="M${x+200} ${y} V${y-150}" stroke="#D85A30" stroke-width="5" fill="none"/><text x="${x+100}" y="${y-14}" font-size="28" font-weight="700" fill="#878787" text-anchor="middle">I</text>`}).join('')}
+  ${[0,1,2].map(n=>`<line x1="${60+200*n}" y1="540" x2="${60+200*n}" y2="525" stroke="#D4537E" stroke-width="3"/>`).join('')}<line x1="660" y1="540" x2="660" y2="525" stroke="#D4537E" stroke-width="3"/>
+  <path d="M60 532 H660" stroke="#D4537E" stroke-width="3"/>
+  <path d="M60 575 v12 H660 v-12" fill="none" stroke="#5E5E5E" stroke-width="3"/><text x="360" y="615" font-size="28" font-weight="600" fill="#5E5E5E" text-anchor="middle">dH = 4 m (o trecho todo)</text></g>
+ <g data-s="3">${[0,1,2].map(n=>`<text x="${160+200*n}" y="565" font-size="24" font-weight="600" fill="#D4537E" text-anchor="middle">1,33 m</text>`).join('')}</g></svg>`,250)}</div>`});
 SC.push({id:'gradS',g:G3,t:'Graduar a reta: escala de declive',pg:'p. 34',steps:[
- st('O que é graduar',4,[],'Marcar em r′ as projeções dos pontos de cotas inteiras.'),
- st('Escala de declive',4,[],'r′ graduada é a escala de declive gᵣ.'),
- st('Na escada',5,[],'As marcas (3) e (4) ficam a 1,33 m uma da outra.'),
- st('Como fazer no papel',4,[],'Tales: semirreta auxiliar, régua e paralelas.')],
+ st('Intervalo × graduar',4,[],'Intervalo é uma medida; graduar é um desenho.'),
+ st('O que se marca',5,[],'Na planta, onde a reta passa pelas cotas inteiras: (3) e (4).'),
+ st('O nome: escala de declive gᵣ',4,[],'r′ com essas marcas é a escala de declive; a apostila escreve gᵣ.'),
+ st('Onde está o intervalo',4,[],'Entre duas marcas seguidas fica um intervalo.'),
+ st('No papel',4,[],'Tales: semirreta auxiliar, régua e paralelas.')],
  sl:`<div class="stg lb2">${HEAD('Elementos da reta    /    5','Apostila   /   p. 34','Graduar a reta: escala de declive')}
- ${E('bd',136,300,'Graduar a reta é marcar sobre r′ as projeções dos pontos de cotas inteiras.',{w:880,s:1})}
- ${E('fm',136,470,'r′ graduada = <b>gᵣ</b>',{s:2})}${E('sm',136,545,'a escala de declive da reta r',{w:860,s:2})}
- ${E('bq',136,640,'Na escada: (3) e (4) a cada 1,33 m',{w:880,s:3})}${E('sm',136,710,'A cota 3 fica a 1,33 m de A′ na planta. Entre duas marcas seguidas, sempre um intervalo.',{w:880,s:3.3})}
- ${E('pr',136,860,'No papel: semirreta auxiliar, régua e paralelas (Teorema de Tales).',{w:900,s:4})}
- ${RIGHT(`<svg viewBox="0 0 760 360" style="width:100%;height:auto;overflow:visible" role="img" aria-label="Planta da longarina graduada: A′(2), (3), (4) e B′(5) a cada 1,33 m">
+ ${E('bq',136,290,'Intervalo: uma medida',{w:880,s:1})}${E('sm',136,345,'um número: na escada, I ≈ 1,33 m',{w:860,s:1})}
+ ${E('bq',136,420,'Graduar: um desenho',{w:880,s:1.3})}${E('sm',136,475,'marcar sobre r′ os pontos de cota inteira',{w:860,s:1.3})}
+ ${E('sm',136,565,'Entre A′(2) e B′(5) faltam as cotas 3 e 4: marcamos em r′ onde a reta passa por elas.',{w:860,s:2})}
+ ${E('sm',136,680,'A r′ com essas marcas é a <b>escala de declive</b>, que a apostila escreve <b>gᵣ</b> (g de graduação, r da reta).',{w:860,s:3})}
+ ${E('sm',136,800,'A distância entre duas marcas seguidas é o <b>intervalo</b>.',{w:860,s:4})}
+ ${E('pr',136,900,'No papel: semirreta auxiliar, régua e paralelas (Teorema de Tales).',{w:1650,s:5})}
+ ${RIGHT(`<svg viewBox="0 0 760 360" style="width:100%;height:auto;overflow:visible" role="img" aria-label="Planta da longarina graduada: A′(2), (3), (4) e B′(5)">
  <text x="20" y="60" font-size="28" fill="#5E5E5E">planta (vista de cima)</text>
  <line x1="40" y1="180" x2="740" y2="180" stroke="#101820" stroke-width="5"/><text x="745" y="160" font-size="28" fill="#101820">r′</text>
  <path d="M68 168 L92 192 M92 168 L68 192 M668 168 L692 192 M692 168 L668 192" stroke="#005492" stroke-width="5"/>
  <text x="80" y="145" font-size="30" font-weight="600" fill="#005492" text-anchor="middle">A′(2)</text><text x="680" y="145" font-size="30" font-weight="600" fill="#005492" text-anchor="middle">B′(5)</text>
- <g data-s="3"><path d="M268 168 L292 192 M292 168 L268 192 M468 168 L492 192 M492 168 L468 192" stroke="#D85A30" stroke-width="5"/>
- <text x="280" y="145" font-size="30" font-weight="600" fill="#D85A30" text-anchor="middle">(3)</text><text x="480" y="145" font-size="30" font-weight="600" fill="#D85A30" text-anchor="middle">(4)</text>
- ${[0,1,2].map(n=>`<path d="M${80+200*n} 230 v14 H${280+200*n} v-14" fill="none" stroke="#005492" stroke-width="3"/><text x="${180+200*n}" y="284" font-size="26" font-weight="600" fill="#005492" text-anchor="middle">1,33 m</text>`).join('')}</g></svg>`,320)}</div>`});
+ <g data-s="2"><path d="M268 168 L292 192 M292 168 L268 192 M468 168 L492 192 M492 168 L468 192" stroke="#D85A30" stroke-width="5"/>
+ <text x="280" y="145" font-size="30" font-weight="600" fill="#D85A30" text-anchor="middle">(3)</text><text x="480" y="145" font-size="30" font-weight="600" fill="#D85A30" text-anchor="middle">(4)</text></g>
+ <g data-s="3"><text x="745" y="220" font-size="34" font-weight="700" fill="#101820">gᵣ</text><text x="390" y="330" font-size="26" fill="#101820" text-anchor="middle">r′ com as marcas = escala de declive gᵣ</text></g>
+ <g data-s="4">${[0,1,2].map(n=>`<path d="M${80+200*n} 222 v14 H${280+200*n} v-14" fill="none" stroke="#D4537E" stroke-width="3"/><text x="${180+200*n}" y="276" font-size="26" font-weight="600" fill="#D4537E" text-anchor="middle">I</text>`).join('')}</g></svg>`,320)}</div>`});
 }
 
+
+SC.push({id:'tabTg',g:G3,t:'Tabela de tangentes',pg:'0° a 89°',still:true,steps:[st('Tabela de tangentes',1,[],'Procure o valor de tg θ e leia o ângulo ao lado.')],
+ sl:`<div class="stg"><style>.stg .tt{border-collapse:collapse;font:500 1.62cqw/1.2 Inter,sans-serif;display:inline-table;margin-right:1.4cqw;vertical-align:top}.stg .tt th{color:#005492;padding:.1cqw .55cqw;border-bottom:2px solid #005492}.stg .tt td{padding:.06cqw .55cqw;border-bottom:1px solid #BDE3FF;text-align:right}.stg .tt td:first-child{color:#D4537E;font-weight:600}</style>${HEAD('Para consulta','Tabela trigonométrica','Tabela de tangentes')}
+ ${E('sm',136,260,'Para achar θ: procure o valor de dV ÷ dH na coluna tg θ e leia o ângulo ao lado. Se ficar entre duas linhas, o ângulo fica entre os dois.',{w:1650})}
+ <div style="left:${PX(136)};top:${PX(345)};width:${PX(1720)}"><table class="tt"><tr><th>θ</th><th>tg θ</th></tr><tr><td>0°</td><td>0,000</td></tr><tr><td>1°</td><td>0,017</td></tr><tr><td>2°</td><td>0,035</td></tr><tr><td>3°</td><td>0,052</td></tr><tr><td>4°</td><td>0,070</td></tr><tr><td>5°</td><td>0,087</td></tr><tr><td>6°</td><td>0,105</td></tr><tr><td>7°</td><td>0,123</td></tr><tr><td>8°</td><td>0,141</td></tr><tr><td>9°</td><td>0,158</td></tr><tr><td>10°</td><td>0,176</td></tr><tr><td>11°</td><td>0,194</td></tr><tr><td>12°</td><td>0,213</td></tr><tr><td>13°</td><td>0,231</td></tr><tr><td>14°</td><td>0,249</td></tr></table><table class="tt"><tr><th>θ</th><th>tg θ</th></tr><tr><td>15°</td><td>0,268</td></tr><tr><td>16°</td><td>0,287</td></tr><tr><td>17°</td><td>0,306</td></tr><tr><td>18°</td><td>0,325</td></tr><tr><td>19°</td><td>0,344</td></tr><tr><td>20°</td><td>0,364</td></tr><tr><td>21°</td><td>0,384</td></tr><tr><td>22°</td><td>0,404</td></tr><tr><td>23°</td><td>0,424</td></tr><tr><td>24°</td><td>0,445</td></tr><tr><td>25°</td><td>0,466</td></tr><tr><td>26°</td><td>0,488</td></tr><tr><td>27°</td><td>0,510</td></tr><tr><td>28°</td><td>0,532</td></tr><tr><td>29°</td><td>0,554</td></tr></table><table class="tt"><tr><th>θ</th><th>tg θ</th></tr><tr><td>30°</td><td>0,577</td></tr><tr><td>31°</td><td>0,601</td></tr><tr><td>32°</td><td>0,625</td></tr><tr><td>33°</td><td>0,649</td></tr><tr><td>34°</td><td>0,675</td></tr><tr><td>35°</td><td>0,700</td></tr><tr><td>36°</td><td>0,727</td></tr><tr><td>37°</td><td>0,754</td></tr><tr><td>38°</td><td>0,781</td></tr><tr><td>39°</td><td>0,810</td></tr><tr><td>40°</td><td>0,839</td></tr><tr><td>41°</td><td>0,869</td></tr><tr><td>42°</td><td>0,900</td></tr><tr><td>43°</td><td>0,933</td></tr><tr><td>44°</td><td>0,966</td></tr></table><table class="tt"><tr><th>θ</th><th>tg θ</th></tr><tr><td>45°</td><td>1,000</td></tr><tr><td>46°</td><td>1,036</td></tr><tr><td>47°</td><td>1,072</td></tr><tr><td>48°</td><td>1,111</td></tr><tr><td>49°</td><td>1,150</td></tr><tr><td>50°</td><td>1,192</td></tr><tr><td>51°</td><td>1,235</td></tr><tr><td>52°</td><td>1,280</td></tr><tr><td>53°</td><td>1,327</td></tr><tr><td>54°</td><td>1,376</td></tr><tr><td>55°</td><td>1,428</td></tr><tr><td>56°</td><td>1,483</td></tr><tr><td>57°</td><td>1,540</td></tr><tr><td>58°</td><td>1,600</td></tr><tr><td>59°</td><td>1,664</td></tr></table><table class="tt"><tr><th>θ</th><th>tg θ</th></tr><tr><td>60°</td><td>1,732</td></tr><tr><td>61°</td><td>1,804</td></tr><tr><td>62°</td><td>1,881</td></tr><tr><td>63°</td><td>1,963</td></tr><tr><td>64°</td><td>2,050</td></tr><tr><td>65°</td><td>2,145</td></tr><tr><td>66°</td><td>2,246</td></tr><tr><td>67°</td><td>2,356</td></tr><tr><td>68°</td><td>2,475</td></tr><tr><td>69°</td><td>2,605</td></tr><tr><td>70°</td><td>2,747</td></tr><tr><td>71°</td><td>2,904</td></tr><tr><td>72°</td><td>3,078</td></tr><tr><td>73°</td><td>3,271</td></tr><tr><td>74°</td><td>3,487</td></tr></table><table class="tt"><tr><th>θ</th><th>tg θ</th></tr><tr><td>75°</td><td>3,732</td></tr><tr><td>76°</td><td>4,011</td></tr><tr><td>77°</td><td>4,331</td></tr><tr><td>78°</td><td>4,705</td></tr><tr><td>79°</td><td>5,145</td></tr><tr><td>80°</td><td>5,671</td></tr><tr><td>81°</td><td>6,314</td></tr><tr><td>82°</td><td>7,115</td></tr><tr><td>83°</td><td>8,144</td></tr><tr><td>84°</td><td>9,514</td></tr><tr><td>85°</td><td>11,430</td></tr><tr><td>86°</td><td>14,301</td></tr><tr><td>87°</td><td>19,081</td></tr><tr><td>88°</td><td>28,636</td></tr><tr><td>89°</td><td>57,290</td></tr></table></div></div>`});
 SC.push({id:'capa',g:GA,t:'Apresentação',pg:'capa',still:true,steps:[st('Apresentação',1,[],'Disciplina de Projeções Cotadas · Capítulo III · Professora Sofia Simões')],
  sl:`<div class="stg lb2"><div style="left:0;right:0;top:${PX(330)};text-align:center;font:500 2.2cqw/1.2 'DM Sans',sans-serif;color:#005492">Disciplina de</div>
  <div style="left:0;right:0;top:${PX(400)};text-align:center;font:600 6.2cqw/1.1 'Inter',sans-serif;letter-spacing:-.015em;color:#101820">Projeções Cotadas</div>
  <div style="left:0;right:0;top:${PX(560)};text-align:center;font:600 3cqw/1.2 'Inter',sans-serif;color:#005492">Capítulo III</div>
  <div style="left:${PX(760)};right:${PX(760)};top:${PX(690)};height:3px;background:#005492"></div>
  <div style="left:0;right:0;top:${PX(740)};text-align:center;font:500 2.4cqw/1.2 'DM Sans',sans-serif;color:#101820">Professora Sofia Simões</div></div>`});
-{const ord=['capa','objetivos','dist','escada','p29q','p29h','p29v','p30','trigI','trig','incl','arcS','p31','rhoS','decl','declQ','rho','p32','intS','p33','talesS','talesA','p33x','gradS','p34','p34a','escadaR','fim','aval','prox','refs'],est=['escada3d','soh','beta','p27a','p27b','p27c','p27d','p34b','p35a','p35b','p36a','p36b'];
+{const ord=['capa','objetivos','dist','escada','p29q','p29h','p29v','p30','trigI','trig','incl','arcS','p31','rhoS','decl','declQ','p32','intS','p33','talesS','talesA','p33x','gradS','p34','p34a','escadaR','fim','aval','prox','refs'],est=['tabTg','escada3d','soh','beta','p27a','p27b','p27c','p27d','p34b','p35a','p35b','p36a','p36b'];
  const by=id=>SC.find(x=>x.id===id),rest=SC.filter(x=>!ord.includes(x.id)&&!est.includes(x.id));
- const out=[...ord.map(by),...est.map(by),...rest].filter(Boolean);by('escada').g='Pergunta da aula';est.forEach(id=>{const x=by(id);if(x)x.g='Para estudar depois da aula'});SC.length=0;SC.push(...out)}
+ const out=[...ord.map(by),...est.map(by),...rest.filter(x=>x.id!=='rho')].filter(Boolean);by('escada').g='Pergunta da aula';est.forEach(id=>{const x=by(id);if(x)x.g='Para estudar depois da aula'});SC.length=0;SC.push(...out)}
 {let html='',g0='';SC.forEach((s,i)=>{if(s.g!==g0){html+=`<h4>${s.g}</h4>`;g0=s.g}html+=`<button data-i="${i}">${s.t}<br><small>${s.pg}</small></button>`});$('navl').innerHTML=html;
  document.querySelectorAll('#navl button').forEach(b=>b.onclick=()=>{load(+b.dataset.i);$('nav').classList.remove('on');$('nb').setAttribute('aria-expanded','false')})}
 const pop=(btn,el)=>{$(btn).onclick=()=>{const on=!$(el).classList.contains('on');['nav','mn'].forEach(x=>$(x).classList.remove('on'));$(el).classList.toggle('on',on);$(btn).setAttribute('aria-expanded',String(on))}};pop('nb','nav');pop('mb','mn');
