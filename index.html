@@ -1865,7 +1865,7 @@ SC.push({id:'fim',g:'Conclusão',t:'Objetivos alcançados',pg:'retomada dos obje
 /* ===== motor ===== */
 let NS=0,lastT=-1,forceCam=true,lastK=-1;
 function load(i,keepT){
- const sc=SC[i];clearG();$('fx').innerHTML='';S=sc;CI=i;sc.steps.forEach(s=>s.a.forEach(a=>a.init()));NS=sc.steps.length;T=keepT?NS:0;playing=false;
+ const sc=SC[i];clearG();$('fx').innerHTML='';S=sc;CI=i;sc.steps.forEach(s=>s.a.forEach(a=>a.init()));NS=sc.steps.length;T=(keepT||sc.still)?NS:0;playing=false;
  $('sl').innerHTML=sc.sl||'';document.body.classList.toggle('slide',!!sc.sl);$('tl').max=NS;$('sg').textContent=sc.g+'   /   '+sc.pg;$('st').textContent=sc.t;
  const se=$('steps');se.innerHTML='';sc.steps.forEach((s,k)=>{const b=document.createElement('button');b.textContent=k+1;b.title=s.t+' (duplo clique: pular)';b.onclick=()=>playStep(k);b.ondblclick=()=>{playing=false;T=k+1};se.appendChild(b)});
  document.querySelectorAll('#navl button').forEach(b=>b.classList.toggle('on',+b.dataset.i===i));
@@ -1998,7 +1998,14 @@ SC.push({id:'gradS',g:G3,t:'Graduar a reta: escala de declive',pg:'p. 34',steps:
  <text x="280" y="145" font-size="30" font-weight="600" fill="#D85A30" text-anchor="middle">(3)</text><text x="480" y="145" font-size="30" font-weight="600" fill="#D85A30" text-anchor="middle">(4)</text>
  ${[0,1,2].map(n=>`<path d="M${80+200*n} 230 v14 H${280+200*n} v-14" fill="none" stroke="#005492" stroke-width="3"/><text x="${180+200*n}" y="284" font-size="26" font-weight="600" fill="#005492" text-anchor="middle">1,33 m</text>`).join('')}</g></svg>`,320)}</div>`});
 }
-{const ord=['objetivos','dist','escada','p29q','p29h','p29v','p30','trig','incl','p31','rhoS','decl','rho','p32','intS','p33','p33x','gradS','p34','p34a','escadaR','fim'],est=['escada3d','soh','beta','p27a','p27b','p27c','p27d','p34b','p35a','p35b','p36a','p36b'];
+
+SC.push({id:'capa',g:GA,t:'Apresentação',pg:'capa',still:true,steps:[st('Apresentação',1,[],'Disciplina de Projeções Cotadas · Capítulo III · Professora Sofia Simões')],
+ sl:`<div class="stg lb2"><div style="left:0;right:0;top:${PX(330)};text-align:center;font:500 2.2cqw/1.2 'DM Sans',sans-serif;color:#005492">Disciplina de</div>
+ <div style="left:0;right:0;top:${PX(400)};text-align:center;font:600 6.2cqw/1.1 'Inter',sans-serif;letter-spacing:-.015em;color:#101820">Projeções Cotadas</div>
+ <div style="left:0;right:0;top:${PX(560)};text-align:center;font:600 3cqw/1.2 'Inter',sans-serif;color:#005492">Capítulo III</div>
+ <div style="left:${PX(760)};right:${PX(760)};top:${PX(690)};height:3px;background:#005492"></div>
+ <div style="left:0;right:0;top:${PX(740)};text-align:center;font:500 2.4cqw/1.2 'DM Sans',sans-serif;color:#101820">Professora Sofia Simões</div></div>`});
+{const ord=['capa','objetivos','dist','escada','p29q','p29h','p29v','p30','trig','incl','p31','rhoS','decl','rho','p32','intS','p33','p33x','gradS','p34','p34a','escadaR','fim'],est=['escada3d','soh','beta','p27a','p27b','p27c','p27d','p34b','p35a','p35b','p36a','p36b'];
  const by=id=>SC.find(x=>x.id===id),rest=SC.filter(x=>!ord.includes(x.id)&&!est.includes(x.id));
  const out=[...ord.map(by),...est.map(by),...rest].filter(Boolean);by('escada').g='Pergunta da aula';est.forEach(id=>{const x=by(id);if(x)x.g='Para estudar depois da aula'});SC.length=0;SC.push(...out)}
 {let html='',g0='';SC.forEach((s,i)=>{if(s.g!==g0){html+=`<h4>${s.g}</h4>`;g0=s.g}html+=`<button data-i="${i}">${s.t}<br><small>${s.pg}</small></button>`});$('navl').innerHTML=html;
