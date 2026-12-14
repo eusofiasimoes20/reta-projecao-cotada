@@ -1683,17 +1683,17 @@ mk29('p29q','reta qualquer','q');mk29('p29h','reta horizontal','h');mk29('p29v',
  const ex=[
   c=>[ln(c,[-2.6,-1.2],[2.4,1.05],[0,.4]),X(R(c,lrp([-2.6,-1.2],[2.4,1.05],.2)),'A′(3)',{t:[.4,.52],dx:-30,dy:-26}),X(R(c,lrp([-2.6,-1.2],[2.4,1.05],.62)),'B′(1)',{t:[.52,.64],dy:-26}),Tx(R(c,[2.4,1.05]),'r′',{dx:12,dy:-12,t:[.3,.4]}),bd(c,'<b class="cR">qualquer</b> · cotas 3 ≠ 1',[.7,.9])],
   c=>[X(R(c,[0,.3]),'r′',{t:[0,.3],dx:12,dy:-24}),bd(c,'<b class="cR">vertical</b> · r′ é um ponto',[.5,.8])],
-  c=>[ln(c,[-2.5,-1.1],[2.5,1.2],[0,.5]),Tx(R(c,[2.5,1.2]),'r′(4)',{dx:16,dy:-12,t:[.4,.55]}),bd(c,'<b class="cR">horizontal</b> · cota 4',[.6,.9])],
-  c=>[ln(c,[-2.6,-1.2],[2.2,.7],[0,.45]),X(R(c,lrp([-2.6,-1.2],[2.2,.7],.25)),'A′(a)',{t:[.45,.6],dx:-30,dy:-26}),X(R(c,lrp([-2.6,-1.2],[2.2,.7],.7)),'B′(b)',{t:[.5,.65],dx:-10,dy:-26}),Tx(R(c,[2.2,.7]),'r′',{dx:12,dy:-12,t:[.35,.45]}),bd(c,'a = b: <b class="cR">horizontal</b><br>a ≠ b: <b class="cR">qualquer</b>',[.65,.95])],
+  c=>[ln(c,[-2.5,-1.1],[2.5,1.2],[0,.5]),Tx(R(c,[2.5,1.2]),'r′(4)',{dx:16,dy:-12,t:[.4,.55]}),bd(c,'<b class="cR">horizontal</b><br>r′(4): a reta toda tem cota 4',[.6,.9])],
+  c=>[ln(c,[-2.6,-1.2],[2.2,.7],[0,.45]),X(R(c,lrp([-2.6,-1.2],[2.2,.7],.58)),'A′(3)',{t:[.45,.6],dx:-30,dy:-26}),Tx(R(c,[2.2,.7]),'r′',{dx:12,dy:-12,t:[.35,.45]}),bd(c,'<b class="cR">indeterminada</b><br>a cota 3 é só do ponto A',[.65,.95])],
   c=>[ln(c,[-2.5,-1.3],[2.5,1.4],[0,.45]),X(R(c,lrp([-2.5,-1.3],[2.5,1.4],.25)),'(2)',{t:[.45,.58],dx:-6,dy:14}),X(R(c,lrp([-2.5,-1.3],[2.5,1.4],.55)),'(3)',{t:[.58,.7],dx:4,dy:14}),Tx(R(c,[2.5,1.4]),'r′',{dx:12,dy:-12,t:[.35,.45]}),bd(c,'<b class="cR">qualquer</b> · graduada',[.72,.95])],
   c=>[ln(c,[-2,1.7],[2.4,-1.5],[0,.45]),X(R(c,lrp([-2,1.7],[2.4,-1.5],.12)),'(0)',{t:[.45,.58],dx:8,dy:-20}),X(R(c,lrp([-2,1.7],[2.4,-1.5],.7)),'(6)',{t:[.58,.7],dx:8,dy:-22}),Tx(R(c,[2.4,-1.5]),'r′',{dx:12,dy:4,t:[.35,.45]}),bd(c,'<b class="cR">qualquer</b> · (0) é o traço',[.72,.95])],
-  c=>[ln(c,[-2.3,1.5],[2.3,-1.6],[0,.45]),X(R(c,lrp([-2.3,1.5],[2.3,-1.6],.2)),'A′(m)',{t:[.45,.58],dx:-40,dy:-26}),X(R(c,lrp([-2.3,1.5],[2.3,-1.6],.75)),'B′(m+3)',{t:[.58,.7],dx:-70,dy:6}),bd(c,'<b class="cR">qualquer</b> · desnível de 3',[.72,.95])],
+  c=>[ln(c,[-2.3,1.5],[2.3,-1.6],[0,.45]),X(R(c,lrp([-2.3,1.5],[2.3,-1.6],.2)),'A′(m)',{t:[.45,.58],dx:-40,dy:-26}),X(R(c,lrp([-2.3,1.5],[2.3,-1.6],.75)),'B′(m+3)',{t:[.58,.7],dx:-70,dy:6}),Tx(R(c,[2.3,-1.6]),'r′',{dx:-26,dy:4,t:[.35,.45]}),bd(c,'<b class="cR">qualquer</b> · desnível de 3',[.72,.95])],
   c=>[ln(c,[-2.5,-1.4],[2.5,.9],[0,.45]),X(R(c,lrp([-2.5,-1.4],[2.5,.9],.25)),'A′(3)',{t:[.45,.58],dx:-6,dy:14}),X(R(c,lrp([-2.5,-1.4],[2.5,.9],.78)),'B′(3)',{t:[.58,.7],dx:-24,dy:-30}),Tx(R(c,[2.5,.9]),'r′',{dx:12,dy:-12,t:[.35,.45]}),bd(c,'<b class="cR">horizontal</b> · cotas iguais',[.72,.95])],
   c=>[X(R(c,[0,.3]),'A′(3) ≡ B′(7) ≡ r′',{t:[0,.3],dx:-60,dy:-28}),bd(c,'<b class="cR">vertical</b> · A′ ≡ B′',[.5,.8])]];
   const BUILT=cells.map(([k,i,j],m)=>ex[m](cc(i,j))),DRAWN=BUILT.flatMap(x=>x.slice(0,-1)).map(x=>{x.t=[.05,.3];x.o.tool=false;return x}),ANS=BUILT.map(x=>{const y=x[x.length-1];y.t=[0,.5];return y});
  SC.push({id:'p30',tf:[.8,.0],g:G2,t:'Posições da reta: exemplos',pg:'p. 30',box:[0,21,0,16.4],cam:'top',steps:[
   st('As três posições e os exemplos da apostila',4,[...grid,...DRAWN]),
-  ...cells.map(([k],m)=>st('Resposta '+k+')',2,[ANS[m]],'Pergunte à turma antes de mostrar a resposta.'))]})}
+  ...cells.map(([k],m)=>st('Resposta '+k+')',2,[ANS[m]],'Pergunte, pause 2 segundos e responda antes de mostrar.'))]})}
 
 /* --- p. 31: inclinação --- */
 {const A=[0,0],B=mul(dg(15),4),a=1.5,b=4.5,F=Fr(A,B,-1),dh=4;const cO=s=>a+s*.75;
