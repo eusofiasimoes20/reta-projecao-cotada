@@ -1639,7 +1639,7 @@ SC.push({id:'p27b',g:G1,t:'Ex. 1b: C(40, 70, 20) e D(60, 30, −30)',pg:'p. 27 �
 
 /* --- Exercício proposto 1c, p. 27 --- */
 {const E=[3,6];
-SC.push({id:'p27c',g:G1,t:'Ex. 1c: E(30, 60, 100) e F(30, 60, 80)',pg:'p. 27 · u = mm',box:[0,6,3,9,10],cam:'home',steps:[
+SC.push({id:'p27c',g:G1,t:'Ex. 1c: E(30, 60, 100) e F(30, 60, 80)',pg:'p. 28 · u = mm',box:[0,6,3,9,10],cam:'home',steps:[
  st('Mesma projetante',6,[PIq(0,7,3,9,{t:[0,.2]}),Dt([3,6,10],{t:[.15,.3],out:1}),Dt([3,6,8],{t:[.2,.35],out:1}),Tx([3,6,10],'E',{c:RD,dx:14,t:[.15,.3],out:1}),Tx([3,6,8],'F',{c:RD,dx:14,t:[.2,.35],out:1}),
   L([3,6,10],[3,6,0],{c:GR,w:.022,t:[.35,.6],out:1}),L([3,6,10],[3,6,8],{c:DV,w:.05,t:[.6,.8],out:1}),Tx([3,6,9],'dV',{c:DV,dx:-26,t:[.7,.85],out:1}),X(E,'',{t:[.6,.75]})],'E e F estão na mesma projetante: suas projeções coincidem.'),
  st('Épura',4,[Cam('top',{t:[0,.6]}),Tx(E,'E′(100) ≡ F′(80)',{c:BL,dy:-26,t:[.5,.8]})]),
@@ -1647,7 +1647,7 @@ SC.push({id:'p27c',g:G1,t:'Ex. 1c: E(30, 60, 100) e F(30, 60, 80)',pg:'p. 27 · 
 
 /* --- Exercício proposto 2, p. 27 --- */
 {const A=[0,0],B=mul(dg(15),8),u=nrm(B),n=prp(u),B1=add(B,mul(n,9));
-SC.push({id:'p27d',g:G1,t:'Ex. 2: dois pontos de um terreno',pg:'p. 27 · escala 1:100',box:[-1,9,-2,11.5],cam:'top',steps:[
+SC.push({id:'p27d',g:G1,t:'Ex. 2: dois pontos de um terreno',pg:'p. 28 · escala 1:100',box:[-1,9,-2,11.5],cam:'top',steps:[
  st('Dados',6,[X(A,'A′(26)',{t:[0,.15],dx:-40,dy:14}),X(B,'B′(17)',{t:[.15,.3],dx:8,dy:14}),L(A,B,{c:BL,w:.035,tool:'ruler',side:1,t:[.3,.7]}),Dm(A,B,-.8,'8 cm',{t:[.7,.9]}),
   Fx('Escala 1:100 → 1 cm no desenho = 1 m no terreno',{t:[.1,.25]}),Fx(dHtxt+': 8 cm → <b>8 m</b>',{t:[.75,.9]})]),
  st('dV na mesma escala',3,[Fx(dVtxt+': 26 − 17 = 9 m → <b>9 cm</b> no desenho',{t:[0,.4]})]),
